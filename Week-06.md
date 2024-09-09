@@ -1,4 +1,4 @@
-## Research
+## Research (part 1)
 
 Research 1(reasons)--Research 2(risk)--Research 3(method to solve)--Research 4(social media)--Research 5(social media)
 
@@ -43,4 +43,39 @@ The aim of the study was to investigate the impact of using Mobile Social Networ
 
 ## Interview
 
-***
+Personal informations (Gather information to investigate the difference between different types of interviewees, and which ones are more likely to face this kind of problem)
+1. What is your age?
+2. What is your current program of study? (Bachelors/Masters + Program)
+3. Are you an international student?
+4. What year of your program are you currently on?
+
+Write down the gender by ourselves, better not ask the name.
+
+**Warm up questions**
+
+1. You’ve been at UQ for a while now, how would you describe your life now?
+2. Do you ever feel lonely or other similar negative emotions? could you describe the details such as when and how?
+
+**Questions related to social needs and missing social activities during school period.**
+
+1. How would you evaluate your current social state?
+2. What social need do you currently feel most urgently in need of? For instance, friendships, romantic relationships, and family.
+3. How many times in a week do you feel like you have meaningful interactions with other people? What are those interactions like?
+4. What aspects of your social state do you personally feel you want to improve ?
+
+**Social insufficiency & emotions & performance**
+1. What is your opinion on fullfilling your social needs relate to stress release?
+2. Have you ever experienced negative emotions as a result of social insufficiency? If so, can you tell me about it? If not, can you tell me about other 3. people's experiences you've observed?
+4. social insufficiency is a big issue among uni student, how would you think this issue affect the academic performance? How about your mental health?
+
+**Questions relate to solutions (like when, where, how and with who will they feel happy and away from social isolation)**
+1. What strategies have you used to cope when you feel socially insufficient?
+2. Give me your opinions on the university's initiatives that helps alleviate social insufficiency. If you feel that's not enough, what kind of assistance would you like the university to provide to meet your social needs?
+3. What kinds of activities do you think would assist you in having an active social life? Could you tell me why you think that would help?
+4. When do you feel most connected to others, and how can you incorporate more of those moments into your daily routine?
+
+**Questions about suggestion for the APP**
+1. What type of app do you think can help you meet your social needs to the greatest extent? Describe in detail how it helps you.
+2. If there's an app that would help improve you social state, what would you want the app to be about(functions)?
+3. What determines whether you use this app?
+4. What suggestions do you have for the app to better meet your inclination?
