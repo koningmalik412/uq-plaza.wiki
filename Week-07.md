@@ -7,7 +7,7 @@ We conducted a total of ... interviews as part of our user research on the domai
 ## Probe
 
 
-## Research (part2)
+## Research (part 2)
 
 
 ## work plan for Stand-up Two
