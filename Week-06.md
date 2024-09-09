@@ -1,6 +1,6 @@
 ## Research
 
-Research 1(reasons)--Research 2(risk)--Research 3(method)--Research 4(social media)--Research 5(social media)
+Research 1(reasons)--Research 2(risk)--Research 3(method to solve)--Research 4(social media)--Research 5(social media)
 
 **Research 1**
 
