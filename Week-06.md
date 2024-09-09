@@ -79,3 +79,7 @@ Write down the gender by ourselves, better not ask the name.
 2. If there's an app that would help improve you social state, what would you want the app to be about(functions)?
 3. What determines whether you use this app?
 4. What suggestions do you have for the app to better meet your inclination?
+
+
+## Interview result
+We conducted a total of ... interviews as part of our user research on the domain.
