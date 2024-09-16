@@ -1,4 +1,7 @@
-## Proposal Slides
+## Proposal slides
+
+***
+***
 
 ## Research (part 1)
 
