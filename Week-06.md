@@ -42,7 +42,7 @@ The aim of the study was to investigate the impact of using Mobile Social Networ
 
 ***
 ***
-## Interview *19
+## Interview * 19
 
 Personal informations (Gather information to investigate the difference between different types of interviewees, and which ones are more likely to face this kind of problem)
 1. What is your age?
