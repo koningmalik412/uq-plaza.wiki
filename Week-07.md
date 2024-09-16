@@ -1,6 +1,5 @@
 ## Observation
 
-***
 > Location 1: Central Library
 
 > Date and Time: September 2, 2024, 17:30 PM - 20:30 PM
