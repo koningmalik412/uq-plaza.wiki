@@ -173,11 +173,138 @@ The study room in the student dormitory presents a stark contrast to the sociall
 ## Observation results
 
 
+
+***
+***
 ## Probe
 
 
-## Research (part 2)
 
+***
+***
+## Research (part 2)
+Research 1 & Research 2 & Research 3 (Design a social media platform for UQ students)
+
+Research 4 & Research 5 & Research 6 (Q1. How to keep users engaged with the app long-term)
+
+Research 7 & Research 8 (Q2. Activities or games to build a sense of belonging on campus)
+
+Research 9 & Research 10 (Q3. How to efficiently complete small tasks or assignments within the app)
+
+Research 11 & Research 12 (Q4. How to promote student communication and social interaction via a social app)
+***
+Research 1
+
+A gamified app for supporting undergraduate students’ mental health: A feasibility and usability study
+
+[https://journals.sagepub.com/doi/full/10.1177/20552076221109059](https://journals.sagepub.com/doi/full/10.1177/20552076221109059)
+
+This study describes the design of a prototype for a gamified, theory-based mobile app that utilizes the Internet of Things to provide personalized data and enhance undergraduate students’ resilience. A total of 74 participants evaluated the prototype and completed an online questionnaire during the COVID-19 lockdowns. The questionnaire included questions examining the design's feasibility for supporting resilience and questions on the System Usability Scale evaluating its usability. Regarding the evaluation of the prototype on improving psychological resilience, positive responses (M = 3.76 out of 5, SD = 0.82) were received for all functions (goal setting for studying, socializing and physical exercise, progress monitoring using sensors or self-reporting, reflection, motivational badges). The System Usability Scale returned an evaluation score of 72.9, indicating a satisfactory degree of usability. The resilience app is a promising proof of concept. Combining Internet of Things capabilities with active user interaction while incorporating behavior change techniques in a gamified environment was well accepted by students. Implications for the design of gamified environments for well-being are drawn. Future research will empirically validate its design using quasi-experimental methods.
+***
+Research 2
+
+The Development of a Forum Mobile Application for Students
+
+[https://ieeexplore.ieee.org/abstract/document/8906430](https://ieeexplore.ieee.org/abstract/document/8906430)
+
+It is found that students tend to be shy when they first enrolled in their university, causing them to have limited friends upon commencement of classes. This is because they are unfamiliar with the new environment or language, making them feel somewhat cultural shocked. This causes them to have a greater chance in getting lost and refuse to enquire help. The feeling of shyness prevents them from breaking the ice with people among them. This then forms another barrier for them to socialize. It is also found that people feel insecure using online forums because malicious users exist on those forums. To avoid being conned, they sometimes choose not to believe what they see in forums. Also, it can be difficult to search online for solutions to a student’s problem. Searching for specific information on search engines may be easy. However, the information provided may not be what the student needs as the search engine only provides posts created by others on different sites, but not tailored to the location and situation of the student. It is also found that some forums do not properly categorize posts, making it hard for searching. Therefore, it is ideal to propose the development of a forum mobile application for students to resolve all the problems found. The methodology adopted in this project is Rapid Application Development. The prototype mobile application is built in Android OS using Android Studio with Java Programming.
+***
+Research 3
+
+Development of a Mobile application for Effective Mental Health Intervention (it will use react)
+
+[https://www.proquest.com/docview/3073676015?pq-origsite=gscholar&fromopenview=true&sourcetype=Scholarly%20Journals](https://www.proquest.com/docview/3073676015?pq-origsite=gscholar&fromopenview=true&sourcetype=Scholarly%20Journals)
+
+The research centers on the creation of a mobile application specifically designed to address mental health challenges. By integrating cognitive behavioral therapy techniques and features like appointment bookings and mindfulness feedback tools, the app is positioned to improve user outcomes. Utilizing platforms like React Native and React, combined with NestJS for enhanced back-end security, the application adheres to the rigorous standards required for mental health interventions. Collaborative efforts with experts, notably the counseling unit of IIUM, ensure the app's alignment with contemporary best practices and research. Preliminary findings indicate a promising tool with the potential to address the global mental health treatment disparity.
+***
+Research 4
+
+Exploring learners’ continuous usage decisions regarding mobile-assisted language learning applications: A social support theory perspective
+
+[https://link.springer.com/article/10.1007/s10639-023-11884-5](https://link.springer.com/article/10.1007/s10639-023-11884-5)
+
+Mobile-assisted language learning (MALL) applications (apps) can provide users with personalized learning content to meet their learning needs. Besides, from the learner perspective, the apps can be regarded as ‘social’ individuals, like anthropomorphic instructors who offer social support to help them with language learning. However, the current literature lacks an investigation of the dominant technological feature of MALL, that is, personalization function influencing users’ assessments of social support and trust towards MALL and subsequently determining their continuous usage intention toward MALL. To address this gap, using stimulus-organism-response theory and social support theory, this study develops a research model by investigating how personalization (stimulus) affects social support in terms of information, emotional and appraisal support and trust (organism), which eventually influence users’ continuance intentions toward MALL apps (response).
+***
+Research 5
+
+Demographics of mobile app usage: long-term analysis of mobile app usage
+
+[https://link.springer.com/article/10.1007/s42486-020-00041-3](https://link.springer.com/article/10.1007/s42486-020-00041-3)
+
+In this paper, we contribute by presenting the first ever long-term study of individual mobile app usage dynamics and how app usage behavior of individuals is influenced by changes in socioeconomic demographic factors over time. Through a novel app dataset we collected, from which we extracted records of 1608 long-term users with more than 3-year app usage and their detailed socioeconomic attributes, we verify the stable correlation between user app usage and user socioeconomic attributes over time and identify a number of representative app usage patterns in connection with specific user attributes.
+***
+Research 6
+
+A Case Study of Learners’ Engagement in Mobile Learning Applications
+
+[https://olj.onlinelearningconsortium.org/index.php/olj/article/view/2827](https://olj.onlinelearningconsortium.org/index.php/olj/article/view/2827)
+
+To fill the research gap, we analyzed learners’ reviews on five top-ranked lifelong learning applications (Udemy, LinkedIn Learning, Coursera, edX, and Skillshare). Inductive coding was used to identify critical factors impacting learners’ engagement in mobile learning applications, such as usability, availability of learning experiences, features to facilitate learning, interpersonal interaction, and incentives for completion. We further explored specific engagement strategies displayed in the analyzed applications through an analytical evaluation. Besides, this study expands Hew’s model of learners’ engagement and suggests new conceptual relationships between critical factors impacting learners’ engagement, self-determination theory, and learners’ engagement.
+***
+Research 7
+
+Using a gamified mobile app to increase student engagement, retention and academic achievement
+
+[https://educationaltechnologyjournal.springeropen.com/articles/10.1186/s41239-017-0069-7](https://educationaltechnologyjournal.springeropen.com/articles/10.1186/s41239-017-0069-7)
+
+This study investigated whether the use of a gamified mobile learning app influenced students’ academic performance and boosted their engagement in the subject. Created to better engage students in lecture content, the app was used to deliver multiple-choice content-based quizzes directly to students’ personal mobile devices post-lecture and pre-tutorial. After measuring the relationships between students’ app usage and their engagement, retention and academic achievement in the subject, it is suggested that following the app’s introduction, student retention rates and academic performance increased, and there was a positive correlation between students’ scoring highly on the app and achieving higher academic grades.
+
+
+***
+Research 8
+
+How Do Mobile Social Apps Matter for College Students’ Satisfaction in Group-Based Learning? The Mediation of Collaborative Learning
+
+[https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.795660/full](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.795660/full)
+
+The results show that as: (1) only the communication function has positive impacts on knowledge sharing, while the impact of the information storing function and information distribution function on knowledge sharing is not significant; (2) knowledge sharing does not affect course satisfaction in a direct way, but it can act indirectly through promoting collaborative learning, which shows the mediating role of collaborative learning. The theoretical implications and practical implications of the study are discussed.
+
+***
+Research 9
+
+The Effect of Mobile Apps on Academic Success
+
+[https://www.edtechdigest.com/2019/03/07/the-effect-of-mobile-apps-on-academic-success/](https://www.edtechdigest.com/2019/03/07/the-effect-of-mobile-apps-on-academic-success/)
+
+Every educator knows that engaging students within the classroom can be a difficult task. To help make this experience more successful, it’s important to figure out what motivates students to focus on the task at hand.
+Each of us has a preferred method of learning or a specific medium from which we prefer to consume information, and for many university students, that is a digital experience utilizing mobile devices and apps.
+Not only does the use of mobile learning help students, but it can also help faculty complete certain lessons quicker, especially when you consider that smartphone learners complete course material [45 percent faster](https://cdn.lynda.com/cms/asset/text/lyndacom-whitepaper-mobile-learning-benefits-20151245042329.pdf) than those using a computer.
+***
+Research 10
+
+12 Mobile apps to develop effective study habits
+
+[https://hospitalityinsights.ehl.edu/effective-study-habits](https://hospitalityinsights.ehl.edu/effective-study-habits)
+
+Many career opportunities require students to perform exceptionally in exams. Poor study habits can hinder students from attaining their desired course certificate and diploma, which may result in not getting the desired job or career position.
+On the positive side, you can develop study habits at any age. Technology provides the tools that motivate students to learn subjects easily. The [research](http://blogs.biomedcentral.com/bmcblog/2017/08/04/improving-students-academic-performance-theres-an-app-for-that/) has found that students who opted to use certain apps saw an improvement in retention and academic performance.
+For this reason, students benefit more when they use technology to study their coursework as opposed to traditional methods like reviewing notes, group study and reading textbooks.
+Here are some of the best apps to develop effective study habits.
+
+***
+Research 11
+
+A Study of Mobile App Use for Teaching and Research in Higher Education
+
+[https://link.springer.com/article/10.1007/s10758-022-09599-6](https://link.springer.com/article/10.1007/s10758-022-09599-6)
+
+We found that mobile apps were used by academics and students for both teaching and research, primarily in the form of document and data storage and exchange, and communication. Very little app use was recorded for in-class activities (teaching) or in-field activities (research). Apps use resulted from personal motivation rather than institutional planning. Both students and academics reported that institutional support and flexibility would likely provide motivation and lead to increased app use for both research and teaching.
+
+***
+Research 12
+
+Changing Mobile Learning Practices: A Multiyear Study 2012–2016
+
+[https://er.educause.edu/articles/2018/4/changing-mobile-learning-practices-a-multiyear-study-2012-2016](https://er.educause.edu/articles/2018/4/changing-mobile-learning-practices-a-multiyear-study-2012-2016)
+
+Since the first iPhone was invented in 2007, mobile devices have progressed from a convenience in our daily lives to a necessity. In higher education, the use of mobile technologies in learning has also increased rapidly over that 10-year period.[1](https://er.educause.edu/articles/2018/4/changing-mobile-learning-practices-a-multiyear-study-2012-2016#fn1) Given mobile's changing nature and affordances, however, it is still unclear how to best integrate the technology into both coursework and institutional strategy.This article compares the results of the 2016 survey to the previous two surveys and addresses three research questions:
+
+1. What types of mobile devices do students use, and how has device ownership changed over time?
+2. How do students use mobile devices and apps, and how has that usage changed over time?
+3. What are students' beliefs about mobile usage, and how have those beliefs changed over time?
+
+***
+***
 
 ## work plan for Stand-up Two
 
