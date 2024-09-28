@@ -178,7 +178,7 @@ The study room in the student dormitory presents a stark contrast to the sociall
 ***
 ## Probe
 ![](img width="719" alt="probe1" src="https://github.com/user-attachments/assets/834133eb-f421-4615-b941-ff17588cd0df")
-
+![](https://private-user-images.githubusercontent.com/180800281/371739438-834133eb-f421-4615-b941-ff17588cd0df.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MDkwMTgsIm5iZiI6MTcyNzUwODcxOCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzM5NDM4LTgzNDEzM2ViLWY0MjEtNDYxNS1iOTQxLWZmMTc1ODhjZDBkZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQwNzMxNThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02OGU0OWNlNzhjMjM3OTZhOTVjOWFiZjkzYWY2M2Q4MTA1OWJlYjE4ZmUxYjQ2NGE4NjE5ZjFiNWY2NGExM2Q4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.IS0DOK5kS6RFxTIPL2Eg-7i26T17jV77jfuXyHiiD-c)
 
 ***
 ***
