@@ -1,10 +1,9 @@
 ## Proposal slides
 
-***
-***
+
 
 ## Team Charter
-
+[S.A.Y.-Charter](https://github.com/user-attachments/files/17173679/S.A.Y._Charter.pdf)
 
 ## Research (part 1)
 
