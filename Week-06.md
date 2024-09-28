@@ -102,8 +102,10 @@ We conducted a total of 19 interviews as part of our user research on the domain
 
 ![](https://private-user-images.githubusercontent.com/180800281/371740878-51984427-b2c3-4551-92bc-ae5be7d8591a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MTA0MDYsIm5iZiI6MTcyNzUxMDEwNiwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzQwODc4LTUxOTg0NDI3LWIyYzMtNDU1MS05MmJjLWFlNWJlN2Q4NTkxYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQwNzU1MDZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iZWU0NDA4OGY4ZWFiOGQzM2IwY2I1NmVlNzM4MTk2NDYxNzRkOWM0MTJhYjBmNTFiN2UxYmViNzIwNmRjYjQ4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.fBSxNoje6nq4QXufxHq7vzoqUHkDrbBW8lVIp128DdU)
 
-(1) App Features:
+(1) App Features
+
 Event-Based Social Networking, Relationship and Friendship Building, Ease of Communication, Real-Time Socializing, Gourmet and Food Experience, Enterprise and Vocational Integration, Inclusion and Interaction
+
 (2) Summary and Analysis
 1. social experiences besides studies
 2. events that form genuine connections
