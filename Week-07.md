@@ -24,6 +24,7 @@ Seating choices reflected social preferences, with group study favoring open spa
 
 Conclusion:
  Students balance academic tasks with social needs in the library, with some showing signs of social insufficiency. Technology helps students maintain social connections even while studying alone. These observations provide insights for improving the social experience of students.
+<img src="https://private-user-images.githubusercontent.com/180800281/371754842-71a7531f-c0c1-42d1-9514-b38bfa9fee19.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MjQwNTgsIm5iZiI6MTcyNzUyMzc1OCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODQyLTcxYTc1MzFmLWMwYzEtNDJkMS05NTE0LWIzOGJmYTlmZWUxOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQxMTQyMzhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iZDA4YzBlMGE5NjY1NTM4ZmQ4MmEzY2ZiZDk2MDMwNTdkOWY1OWE4MjA5ZDQzMWIxODU2MmRiODZmMDBkNjE3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.9ecCqo8JBmo9nl73kwhH3cd7Ipno4x4Azz8_qnYCFoo" alt="Image description" width="600" height="400">
 
 ***
 > Location 2: University Dining Hall, Free Dinner Distribution Area
@@ -168,14 +169,12 @@ Results:
 Discussion:
 The study room in the student dormitory presents a stark contrast to the socially active environment of the Fitness Centre. Students here exhibit signs of social isolation, such as maintaining physical distance from others and avoiding communication. The lack of engagement, coupled with prolonged time spent alone, suggests a higher risk of social withdrawal. While the space is conducive to focused work, it does not foster social connections, making it a more isolating environment for students.
 ***
-***
+
 
 ## Observation results
 
 
 
-***
-***
 ## Probe
 ![](https://private-user-images.githubusercontent.com/180800281/371739438-834133eb-f421-4615-b941-ff17588cd0df.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MDkwMTgsIm5iZiI6MTcyNzUwODcxOCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzM5NDM4LTgzNDEzM2ViLWY0MjEtNDYxNS1iOTQxLWZmMTc1ODhjZDBkZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQwNzMxNThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02OGU0OWNlNzhjMjM3OTZhOTVjOWFiZjkzYWY2M2Q4MTA1OWJlYjE4ZmUxYjQ2NGE4NjE5ZjFiNWY2NGExM2Q4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.IS0DOK5kS6RFxTIPL2Eg-7i26T17jV77jfuXyHiiD-c)
 
@@ -183,8 +182,7 @@ The study room in the student dormitory presents a stark contrast to the sociall
 
 ![](https://private-user-images.githubusercontent.com/180800281/371740216-c8c80152-a812-45ea-8e9a-6201f1ab8ca5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MDk2MTIsIm5iZiI6MTcyNzUwOTMxMiwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzQwMjE2LWM4YzgwMTUyLWE4MTItNDVlYS04ZTlhLTYyMDFmMWFiOGNhNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQwNzQxNTJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iZWJlZWEyOTYzZGI0ZDFhZWZjZDZmNjczNmFjYmQ4YzE5YTMyOGJlMGU2ZmFhZjA1NWNiYzFhOTZjYTI2ZTE0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.sK-tOssuDr5b8_Jed83c30E8e19t2fndy7jtNt_6I8Q)
 
-***
-***
+
 ## Research (part 2)
 Research 1 & Research 2 & Research 3 (Design a social media platform for UQ students)
 
@@ -306,8 +304,6 @@ Since the first iPhone was invented in 2007, mobile devices have progressed from
 2. How do students use mobile devices and apps, and how has that usage changed over time?
 3. What are students' beliefs about mobile usage, and how have those beliefs changed over time?
 
-***
-***
 
 ## work plan for Stand-up Two
 
