@@ -32,6 +32,8 @@ Find 13 users to test our prototype
 
 
 ## Coding
+1. React 
+2. APP
 
 
 ## Function plan
