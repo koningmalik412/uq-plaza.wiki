@@ -52,6 +52,8 @@ Some students showed signs of discomfort or social anxiety, choosing isolated se
 
 Conclusion:
  The dinner event supported both group and solo social interactions, with technology playing a role in managing social engagement. It served as a platform for casual socializing and meeting peers.
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371754845-13231646-18bb-403d-8d03-69ff954ef72f.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MjQwNTgsIm5iZiI6MTcyNzUyMzc1OCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODQ1LTEzMjMxNjQ2LTE4YmItNDAzZC04ZDAzLTY5ZmY5NTRlZjcyZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQxMTQyMzhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xNGEyYTU3MjAzZjJlNzFlYmRjMTJlZGY2NDk3MTQxMDhmNWY4Y2E0YjRhYzFkZDRjYWQ2ZWNlZmVjMjRkZWU1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TF-rHlkSn5Q3JjMVSKHWXyXO-hdKHduM2rrNP1t7ctg" alt="Image description" width="800" height="200">
 ***
 > Location 3: University Bus Stop, Main Campus Entrance
 
@@ -74,6 +76,8 @@ Social Needs Indicators:
 Some students showed signs of impatience or boredom, such as checking their phones frequently. A few seemed eager to leave quickly.
 Conclusion:
 The bus stop primarily served as a waiting area with minimal social interaction. Most students focused on their phones, with group interactions being the exception. Technology played a significant role in managing time and social connections.
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371754846-82a569b4-4e08-434f-943b-a0a473a9a9f0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MjQwNTgsIm5iZiI6MTcyNzUyMzc1OCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODQ2LTgyYTU2OWI0LTRlMDgtNDM0Zi05NDNiLWEwYTQ3M2E5YTlmMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQxMTQyMzhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lZTM2YzAyYTc2MGMzYjhjNmVlMTk4Y2Q4YmUxNmE2MGNlNDk5YjZlODI0YjMxNDcwZWQyMWQ1NDE0OTA5YzM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.S0UL_Nnm2qIf63Lnwv826ZWKpfDY_xeLHw1nK8s4bvE" alt="Image description" width="800" height="200">
 ***
 > Location 4: The school canteen
 
@@ -91,6 +95,8 @@ Discuss
 These observations show that there are significant differences in students' social behavior in the cafeteria. Students who eat alone may be more inclined to seek personal space or avoid social interaction, while students who eat in groups use the opportunity to strengthen social connections. This may reflect students' different social needs and habits.
 
 For design decisions, this points to the need for more support and opportunities to encourage students who dine alone to engage in social activities. Consider setting up a dedicated social area in the cafeteria or organizing regular social lunch events to help students who normally eat alone integrate into the social network.
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371754846-82a569b4-4e08-434f-943b-a0a473a9a9f0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MjQwNTgsIm5iZiI6MTcyNzUyMzc1OCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODQ2LTgyYTU2OWI0LTRlMDgtNDM0Zi05NDNiLWEwYTQ3M2E5YTlmMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQxMTQyMzhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lZTM2YzAyYTc2MGMzYjhjNmVlMTk4Y2Q4YmUxNmE2MGNlNDk5YjZlODI0YjMxNDcwZWQyMWQ1NDE0OTA5YzM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.S0UL_Nnm2qIf63Lnwv826ZWKpfDY_xeLHw1nK8s4bvE" alt="Image description" width="800" height="200">
 ***
 > Location 5: School Lawn (beanbag sofa area)
 
@@ -108,6 +114,8 @@ Discuss
 In a relaxing environment, students who rested alone showed a strong need for personal space, while those who rested in groups used the space for relaxed social interaction. This shows that the different needs of students need to be taken into account when designing the rest space.
 
 Design decisions can include more divided areas on the lawn, providing Spaces that both cater for solo breaks and promote social interaction. At the same time, consider organizing outdoor social activities to encourage more students to use these Spaces to interact.
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371754846-82a569b4-4e08-434f-943b-a0a473a9a9f0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MjQwNTgsIm5iZiI6MTcyNzUyMzc1OCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODQ2LTgyYTU2OWI0LTRlMDgtNDM0Zi05NDNiLWEwYTQ3M2E5YTlmMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQxMTQyMzhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lZTM2YzAyYTc2MGMzYjhjNmVlMTk4Y2Q4YmUxNmE2MGNlNDk5YjZlODI0YjMxNDcwZWQyMWQ1NDE0OTA5YzM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.S0UL_Nnm2qIf63Lnwv826ZWKpfDY_xeLHw1nK8s4bvE" alt="Image description" width="800" height="200">
 ***
 > Location 6: Health Week Activities (Free Food Distribution area)
 
@@ -123,6 +131,8 @@ Group participation: Other students choose to come with friends and have a livel
 
 Discuss
 In this short activity, students' social behavior still showed obvious differentiation. Students who participated alone were more likely to complete tasks quickly and with less social interaction, while those who participated in groups enjoyed the social process more. This suggests that when designing similar activities, we can add social links, such as setting up interactive games or social areas, to encourage more students who participate alone to participate in social interaction and enhance their activity experience.
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371754846-82a569b4-4e08-434f-943b-a0a473a9a9f0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MjQwNTgsIm5iZiI6MTcyNzUyMzc1OCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODQ2LTgyYTU2OWI0LTRlMDgtNDM0Zi05NDNiLWEwYTQ3M2E5YTlmMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQxMTQyMzhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lZTM2YzAyYTc2MGMzYjhjNmVlMTk4Y2Q4YmUxNmE2MGNlNDk5YjZlODI0YjMxNDcwZWQyMWQ1NDE0OTA5YzM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.S0UL_Nnm2qIf63Lnwv826ZWKpfDY_xeLHw1nK8s4bvE" alt="Image description" width="800" height="200">
 ***
 > Location 7: Great Court Path next to Merlo
 
@@ -137,6 +147,8 @@ The observation was conducted from 11:30 to 12:10, spanning 40 minutes, and prov
 
 Discussion
 From the results, we can observe a great separation between students who travelled alone versus students who travelled with someone else. The total number of students who travelled in pairs amounts to 258, almost half of the people who travelled alone, not including people who travelled in groups. While travelling alone is not a sole indicator of loneliness or social isolation, this observation is still useful in reflecting the social behavior of current students. Wether it is to get lunch or go home, the majority of students prefer to travel alone instead of finding friends or a group of friends to perform this social action together.
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371754846-82a569b4-4e08-434f-943b-a0a473a9a9f0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MjQwNTgsIm5iZiI6MTcyNzUyMzc1OCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODQ2LTgyYTU2OWI0LTRlMDgtNDM0Zi05NDNiLWEwYTQ3M2E5YTlmMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQxMTQyMzhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lZTM2YzAyYTc2MGMzYjhjNmVlMTk4Y2Q4YmUxNmE2MGNlNDk5YjZlODI0YjMxNDcwZWQyMWQ1NDE0OTA5YzM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.S0UL_Nnm2qIf63Lnwv826ZWKpfDY_xeLHw1nK8s4bvE" alt="Image description" width="800" height="200">
 ***
 > Location 8:   UQ Sport Fitness Centre
 
@@ -153,6 +165,8 @@ Results:
 
 Discussion:
 The UQ Sport Fitness Centre fosters a socially active environment. Although students in the gym may prefer individual activities, they remain open to socializing, showing no signs of social withdrawal or isolation. The activity room, with its emphasis on group activities, further promotes interaction and social bonding. Overall, students in this setting are less likely to experience social isolation, as the environment encourages casual conversation and group engagement.
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371754846-82a569b4-4e08-434f-943b-a0a473a9a9f0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MjQwNTgsIm5iZiI6MTcyNzUyMzc1OCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODQ2LTgyYTU2OWI0LTRlMDgtNDM0Zi05NDNiLWEwYTQ3M2E5YTlmMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQxMTQyMzhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lZTM2YzAyYTc2MGMzYjhjNmVlMTk4Y2Q4YmUxNmE2MGNlNDk5YjZlODI0YjMxNDcwZWQyMWQ1NDE0OTA5YzM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.S0UL_Nnm2qIf63Lnwv826ZWKpfDY_xeLHw1nK8s4bvE" alt="Image description" width="800" height="200">
 ***
 > Location 9:    Student Dormitory Study Room
 
@@ -169,12 +183,12 @@ Results:
 
 Discussion:
 The study room in the student dormitory presents a stark contrast to the socially active environment of the Fitness Centre. Students here exhibit signs of social isolation, such as maintaining physical distance from others and avoiding communication. The lack of engagement, coupled with prolonged time spent alone, suggests a higher risk of social withdrawal. While the space is conducive to focused work, it does not foster social connections, making it a more isolating environment for students.
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371754846-82a569b4-4e08-434f-943b-a0a473a9a9f0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MjQwNTgsIm5iZiI6MTcyNzUyMzc1OCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODQ2LTgyYTU2OWI0LTRlMDgtNDM0Zi05NDNiLWEwYTQ3M2E5YTlmMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQxMTQyMzhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lZTM2YzAyYTc2MGMzYjhjNmVlMTk4Y2Q4YmUxNmE2MGNlNDk5YjZlODI0YjMxNDcwZWQyMWQ1NDE0OTA5YzM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.S0UL_Nnm2qIf63Lnwv826ZWKpfDY_xeLHw1nK8s4bvE" alt="Image description" width="800" height="200">
 ***
 
-
 ## Observation results
-
-
+<img src="https://private-user-images.githubusercontent.com/180800281/371754846-82a569b4-4e08-434f-943b-a0a473a9a9f0.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MjQwNTgsIm5iZiI6MTcyNzUyMzc1OCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODQ2LTgyYTU2OWI0LTRlMDgtNDM0Zi05NDNiLWEwYTQ3M2E5YTlmMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQxMTQyMzhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lZTM2YzAyYTc2MGMzYjhjNmVlMTk4Y2Q4YmUxNmE2MGNlNDk5YjZlODI0YjMxNDcwZWQyMWQ1NDE0OTA5YzM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.S0UL_Nnm2qIf63Lnwv826ZWKpfDY_xeLHw1nK8s4bvE" alt="Image description" width="800" height="200">
 
 ## Probe
 ![](https://private-user-images.githubusercontent.com/180800281/371739438-834133eb-f421-4615-b941-ff17588cd0df.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MDkwMTgsIm5iZiI6MTcyNzUwODcxOCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzM5NDM4LTgzNDEzM2ViLWY0MjEtNDYxNS1iOTQxLWZmMTc1ODhjZDBkZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQwNzMxNThaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02OGU0OWNlNzhjMjM3OTZhOTVjOWFiZjkzYWY2M2Q4MTA1OWJlYjE4ZmUxYjQ2NGE4NjE5ZjFiNWY2NGExM2Q4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.IS0DOK5kS6RFxTIPL2Eg-7i26T17jV77jfuXyHiiD-c)
