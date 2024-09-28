@@ -177,6 +177,7 @@ The study room in the student dormitory presents a stark contrast to the sociall
 ***
 ***
 ## Probe
+![Image description](img width="719" alt="probe1" src="https://github.com/user-attachments/assets/834133eb-f421-4615-b941-ff17588cd0df")
 
 
 
