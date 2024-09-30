@@ -1,5 +1,5 @@
 ## Proposal slides
-
+[S.A.Y._DesignProposal](https://github.com/user-attachments/files/17186668/S.A.Y._DesignProposal.pdf)
 
 
 ## Team Charter
