@@ -1,4 +1,4 @@
-# DECO3500 UQ Socialization App Wiki
+# DECO3500 UQ Socialization App Wiki (UQ Plaza)
 
 The wiki will outline the design process and provide a guide on using the app.
 
