@@ -33,3 +33,12 @@
 <img src="https://private-user-images.githubusercontent.com/180800281/371757536-d1c3bfb9-8f35-4877-8655-9f527cf9d1c4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjc1MjcwMjQsIm5iZiI6MTcyNzUyNjcyNCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU3NTM2LWQxYzNiZmI5LThmMzUtNDg3Ny04NjU1LTlmNTI3Y2Y5ZDFjNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwOTI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDkyOFQxMjMyMDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT02ZmU4Zjg4ZDUyMmExMmQ4YjgzOTY0MTJmMTNmMDkyZTZhYzZlNjRiMWE2MGQzOGJkZDMwMmQ1NmRhOWU1MWYwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.YmSNTSAF2b4sxKpepZKgWzEKR-q_WG-DEAPhi3bpb5I" alt="Image description" width="215" height="300">
 
 ## stand-up one
+The feedback received is as follows：
+
+1. Emotional map: Many people may be concerned about privacy. It is recommended to add more privacy options, such as "only visible to friends" or "anonymous status", and it is also hoped that the public duration of emotional states can be manually set.
+
+2. Interface design: It is hoped that the interface is simple, and the emotional map and recommended activities are directly displayed on the homepage. Other settings can be placed on the secondary page.
+
+3. Data security: It is hoped that data encryption can be used, and historical data can be cleared regularly to ensure privacy.
+
+4. Emotions and interests: Students tend to find people based on interests, and only need emotional matching when they are in a specific mood. It is hoped that the app can recommend activities that match the emotional state.
