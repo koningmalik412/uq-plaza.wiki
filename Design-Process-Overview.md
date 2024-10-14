@@ -5,17 +5,17 @@
 [information sheet](https://github.com/user-attachments/files/17359991/3500information.sheet.pdf)
 
 # prototype
-## how to deploy 
+## 1. how to deploy 
 [Figma Prototype](https://www.figma.com/design/DX13iD5eZX0sLRg0v771oW/UQ-Socialization-App?node-id=0-1&t=WQEik1chB6WKlcNU-1)
 
-## how to use (including any login credentials)
+## 2. how to use (including any login credentials)
 
 
-# Summary (what is the problem/opportunity space and how did you address it?)
-## problem/opportunity space
+# Summary 
+## 1. problem/opportunity space
 The problem that the UQ Social App solves is that students lack meaningful social connections on campus, which leads to students feeling isolated. Many students have difficulty finding peers with similar interests or preferences. The app combines social and mobile concepts to promote a more interactive and socially aware campus environment, enabling students to connect in real time based on common interests and emotions. The app combines real-time mood maps with location-based connections to help students discover peers and activities, promote deeper social connections, and improve campus life.
 
-## how did you address it?
+## 2. how did you address it?
 
 
 # Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
