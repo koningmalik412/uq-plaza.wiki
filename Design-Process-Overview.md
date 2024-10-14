@@ -31,6 +31,7 @@ The problem that the UQ Social App solves is that students lack meaningful socia
 ### Artifacts and process
 1. 1000 word design process overview (wiki page): NA DAI & Liwen Ai
 2. Academic paper and several research, sources, insights: all team member
+
    (1) interviews: all team member
 
    (2) Observations: NA DAI & Liwen Ai & Malik & Jing He
