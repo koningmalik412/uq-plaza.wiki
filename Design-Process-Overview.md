@@ -26,7 +26,7 @@ The problem that the UQ Social App solves is that students lack meaningful socia
 ### Tradeshow
 1. poster and information sheet design & content & print : NA DAI & Liwen Ai
 2. Three-minute pitch script : NA DAI 
-3. Expliolt connection to social and mobile computing concepts: Malik
+3. Expliolt connection to social and mobile computing concepts: Malik & Leah
 4. Multi-user prototype for demo: Malik & Leah
 ### Artifacts and process
 1. 1000 word design process overview (wiki page): NA DAI & Liwen Ai
