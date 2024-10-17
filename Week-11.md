@@ -13,7 +13,7 @@
 
 ##  Poster
 
-https://github.com/user-attachments/files/17360093/3500poster1.pdf
+[UQ Plaza poster](https://github.com/user-attachments/files/17360093/3500poster1.pdf)
 
 
 ##  ins post
