@@ -62,11 +62,69 @@ Through these features, the UQ Plaza app helps students create more personalized
 
 We first identified the core issue: students feel socially isolated on campus. Our goal is to create an app that enhances social connectivity by leveraging shared interests, emotional states, and real-time campus dynamics. To verify this problem, we have carried out the following work:
 
-**Research:** Find out the reasons and hazards of loneliness among college students, and how to help students solve social problems and alleviate loneliness.
+** (1) Research:** Find out the reasons and hazards of loneliness among college students, and how to help students solve social problems and alleviate loneliness.
 
-**User Interviews:** Interview students about their social habits and the challenges of making meaningful connections.
+** (2) User Interviews:** Interview students about their social habits and the challenges of making meaningful connections.
 
-**Observation:** Study social interactions in major areas of campus to understand when and where social connections are most likely to occur.
+<img src="https://private-user-images.githubusercontent.com/180800281/377717719-17d5a100-b56d-4e2d-8e3f-ac8cd7c72391.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjUxNjgsIm5iZiI6MTcyOTIyNDg2OCwicGF0aCI6Ii8xODA4MDAyODEvMzc3NzE3NzE5LTE3ZDVhMTAwLWI1NmQtNGUyZC04ZTNmLWFjOGNkN2M3MjM5MS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDE0MjhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xZGJhYzNmYTE3ZjkzYzMwNzI0NTRkMDY2YjkzOGNlYTBhYWIzYTYwMmUwZDUxODllOTUzZWMwMWUwMTNhMmY4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.3r46S_HoDPQDn0hMluvDbjWOZjmTpru7Tv2worGMOEM" alt="Image description" width="600" height="250">
+
+
+** (3) Observation:** Study social interactions in major areas of campus to understand when and where social connections are most likely to occur.
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371754865-bd6f2b95-414a-40a1-b750-17b380ae3bca.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjU1NTksIm5iZiI6MTcyOTIyNTI1OSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODY1LWJkNmYyYjk1LTQxNGEtNDBhMS1iNzUwLTE3YjM4MGFlM2JjYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDIwNTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mNjZhYTgwNzU1MTA2N2ZkOTJlMWJjMDlmODJiYjY0ZDMwNDVmOTI2ZWQ2Zjk2Y2IxZjEzNGUzNDFjNTBkMWQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.W3st8XQZoJk4LcYUSefvcHFZ3ks9iWXOVXnrREMAt_8" alt="Image description" width="700" height="300">
+
+**2. Creative conception and concept development**
+
+Based on the results of research, interview and observation, our team brainstormed and proposed some solutions that could solve these challenges, such as personalized recommendation, school activity recommendation, platform for searching courses and communicating with teammates, etc., and designed the first prototype (V1), as shown in the figure:
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371757527-38e49639-90cb-402d-9d8d-bdeb7dfde2d7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjY1MDQsIm5iZiI6MTcyOTIyNjIwNCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU3NTI3LTM4ZTQ5NjM5LTkwY2ItNDAyZC05ZDhkLWJkZWI3ZGZkZTJkNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDM2NDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iODAwYzA2YmVhMmM4NThhMTcyOWIyOTgxOGUxMjBhODU3NWMwMzg5NGUxYTU5M2FmODdkNGM3YWViOWJhMjI0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.4umimUxiSnNYEEdIEm1n6-Dq8HarHns8LS3PhGbD29k" alt="Image description" width="700" height="400">
+
+We apply social presence theory to ensure that design enhances a sense of presence and connection between users, encouraging more authentic and engaging social interactions.
+
+**3. Design evolution**
+In order to further modify and iterate our app functions, we conducted the second round of research and probe:
+** (1) Research**: We focus on the exploration of app functions and find solutions to the following problems:
+       
+       ① How to keep users engaged with the app long-term?
+
+       ② Activities or games to build a sense of belonging on campus
+
+       ③ How to efficiently complete small tasks?
+
+       ④ How to promote student communication and social interaction?
+
+<img src="https://private-user-images.githubusercontent.com/180800281/377726693-b029e377-8453-4887-862c-1bbed868dab6.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjc3NTMsIm5iZiI6MTcyOTIyNzQ1MywicGF0aCI6Ii8xODA4MDAyODEvMzc3NzI2NjkzLWIwMjllMzc3LTg0NTMtNDg4Ny04NjJjLTFiYmVkODY4ZGFiNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDU3MzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMGYyYjg0NjdiYzdlYWE2NTcxNjA5MGFiNGY4YTlmMjE1OGY2NTFiOWFhNjNmMTgxODk2NGM4NjdkYjU1NzJmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.YGvMxLwWRbMwzftehuRL2olKI0RQcE0Le5Oml48CIu8" alt="Image description" width="700" height="400">
+
+<img src="https://private-user-images.githubusercontent.com/180800281/377726709-b2a2f17b-6f22-48bf-b192-170631fc5f2a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjc3NTMsIm5iZiI6MTcyOTIyNzQ1MywicGF0aCI6Ii8xODA4MDAyODEvMzc3NzI2NzA5LWIyYTJmMTdiLTZmMjItNDhiZi1iMTkyLTE3MDYzMWZjNWYyYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDU3MzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZmU0MGNiNzkzMmY2YTA2ZTkxYjgyMTE5OTA5MzE4NGJlZjQxM2ZlMjYwYzhmZmEyMzU2NDRkMmZjZmIxMzY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.EOdmQjmcfs18xod_53kS6Pfu3vwCxbnj11a_XNKN9Ow" alt="Image description" width="700" height="500">
+
+      
+** (2) Probe**:We designed several questions based on app functions to collect feedback from users after testing.
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371739438-834133eb-f421-4615-b941-ff17588cd0df.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjgxNjIsIm5iZiI6MTcyOTIyNzg2MiwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzM5NDM4LTgzNDEzM2ViLWY0MjEtNDYxNS1iOTQxLWZmMTc1ODhjZDBkZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTA0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZjJiM2I1MTRlNjdiNDI3NDNkMWQ2ZmE5Y2ViZjU2NzYxMGM5N2JhYTRkZGFlYjcxOTIyNGNmMzJiYTExNDkwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.VhQR0MPaSPr7mNgrVQzwtekFt5WyOKv3k4wRjeOiBSk" alt="Image description" width="700" height="400">
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371739832-3d470852-3381-452b-9b2a-72e0a0fa6818.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjgxODMsIm5iZiI6MTcyOTIyNzg4MywicGF0aCI6Ii8xODA4MDAyODEvMzcxNzM5ODMyLTNkNDcwODUyLTMzODEtNDUyYi05YjJhLTcyZTBhMGZhNjgxOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTA0NDNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zY2MzZmRkNjdmMDQ5NWU3YjEyYTc2NGJlOGM0OTZjYmMwNjY4N2E5MjQ3YmYzMDIxZjEyMGFhZjFhZTMyYjM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.eRyEXQoqJNQ84Pnt05KsN81G1ESfHtDRHcRLUj1sbrk" alt="Image description" width="700" height="400">
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371740216-c8c80152-a812-45ea-8e9a-6201f1ab8ca5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjgxODMsIm5iZiI6MTcyOTIyNzg4MywicGF0aCI6Ii8xODA4MDAyODEvMzcxNzQwMjE2LWM4YzgwMTUyLWE4MTItNDVlYS04ZTlhLTYyMDFmMWFiOGNhNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTA0NDNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zYzlhNmIzNzVlOWM5MmVmYzYzZGNkNTAyYmU1MTgyYmY0OGU0OGQwNjM3ZWExN2VmYWUxOGRkZjk1ZjVmNzM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.jU7NxGELaEB1jM4VCb09CxU750en0pJkswXJY_HkWvE" alt="Image description" width="700" height="400">
+
+
+According to the user feedback of V1 prototype, we iterated the design and made the following improvements (V2 prototype):
+
+      ① Create account -> personality test
+
+      ② Change games tab to events tab
+
+      ③ Homepage to filter by friends like instagram or by community like reddit
+
+      ④ Discover to be centered around finding friends or friend groups
+
+      ⑤ Community to find communities to join or find friends in communities
+
+      ⑥ Chat to talk to friends, friend group chats, teamwork, or course help
+
+      ⑦ Events tab to see time based events or available 
+
+
+<img src="https://private-user-images.githubusercontent.com/180800281/377727240-1a5ae2c2-dfa6-40f5-a80e-33192964fbcf.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjc3NTMsIm5iZiI6MTcyOTIyNzQ1MywicGF0aCI6Ii8xODA4MDAyODEvMzc3NzI3MjQwLTFhNWFlMmMyLWRmYTYtNDBmNS1hODBlLTMzMTkyOTY0ZmJjZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDU3MzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMDk3MzM4NDIxYTA3Y2VkODMzMGQ0OGM3NjZkYzAwNTc3MzNmNWM2NzVjNDRjOTMxNzk4MDE3Yzk4NjkyYjkyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.atw2UmLIxp7hiLdsuaX0kII33tInUWEiLi10CQIP54I" alt="Image description" width="700" height="500">
 
 
 
