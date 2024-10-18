@@ -10,7 +10,7 @@
 
 ##  Final APP
 
-
+[Final APP Prototype](https://www.figma.com/design/DX13iD5eZX0sLRg0v771oW/UQ-Socialization-App?node-id=0-1&t=WQEik1chB6WKlcNU-1)
 
 ## promotional materia
 1. poster
