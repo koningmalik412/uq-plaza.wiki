@@ -81,19 +81,19 @@ Based on the results of research, interview and observation, our team brainstorm
 
 We apply social presence theory to ensure that design enhances a sense of presence and connection between users, encouraging more authentic and engaging social interactions.
 
-**3. Design evolution**
+**3. Design evolution (V2)**
 
 In order to further modify and iterate our app functions, we conducted the second round of research and probe:
 
 **(1) Research:** We focus on the exploration of app functions and find solutions to the following problems:
-       
-       ① How to keep users engaged with the app long-term?
 
-       ② Activities or games to build a sense of belonging on campus
+① How to keep users engaged with the app long-term?
 
-       ③ How to efficiently complete small tasks?
+② Activities or games to build a sense of belonging on campus
 
-       ④ How to promote student communication and social interaction?
+③ How to efficiently complete small tasks?
+
+④ How to promote student communication and social interaction?
 
 <img src="https://private-user-images.githubusercontent.com/180800281/377726693-b029e377-8453-4887-862c-1bbed868dab6.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjc3NTMsIm5iZiI6MTcyOTIyNzQ1MywicGF0aCI6Ii8xODA4MDAyODEvMzc3NzI2NjkzLWIwMjllMzc3LTg0NTMtNDg4Ny04NjJjLTFiYmVkODY4ZGFiNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDU3MzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMGYyYjg0NjdiYzdlYWE2NTcxNjA5MGFiNGY4YTlmMjE1OGY2NTFiOWFhNjNmMTgxODk2NGM4NjdkYjU1NzJmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.YGvMxLwWRbMwzftehuRL2olKI0RQcE0Le5Oml48CIu8" alt="Image description" width="700" height="400">
 
@@ -102,32 +102,86 @@ In order to further modify and iterate our app functions, we conducted the secon
       
 **(2) Probe:** We designed several questions based on app functions to collect feedback from users after testing.
 
-<img src="https://private-user-images.githubusercontent.com/180800281/371739438-834133eb-f421-4615-b941-ff17588cd0df.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjgxNjIsIm5iZiI6MTcyOTIyNzg2MiwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzM5NDM4LTgzNDEzM2ViLWY0MjEtNDYxNS1iOTQxLWZmMTc1ODhjZDBkZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTA0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZjJiM2I1MTRlNjdiNDI3NDNkMWQ2ZmE5Y2ViZjU2NzYxMGM5N2JhYTRkZGFlYjcxOTIyNGNmMzJiYTExNDkwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.VhQR0MPaSPr7mNgrVQzwtekFt5WyOKv3k4wRjeOiBSk" alt="Image description" width="700" height="300">
+<img src="https://private-user-images.githubusercontent.com/180800281/371739438-834133eb-f421-4615-b941-ff17588cd0df.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjgxNjIsIm5iZiI6MTcyOTIyNzg2MiwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzM5NDM4LTgzNDEzM2ViLWY0MjEtNDYxNS1iOTQxLWZmMTc1ODhjZDBkZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTA0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZjJiM2I1MTRlNjdiNDI3NDNkMWQ2ZmE5Y2ViZjU2NzYxMGM5N2JhYTRkZGFlYjcxOTIyNGNmMzJiYTExNDkwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.VhQR0MPaSPr7mNgrVQzwtekFt5WyOKv3k4wRjeOiBSk" alt="Image description" width="700" height="250">
 
-<img src="https://private-user-images.githubusercontent.com/180800281/371739832-3d470852-3381-452b-9b2a-72e0a0fa6818.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjgxODMsIm5iZiI6MTcyOTIyNzg4MywicGF0aCI6Ii8xODA4MDAyODEvMzcxNzM5ODMyLTNkNDcwODUyLTMzODEtNDUyYi05YjJhLTcyZTBhMGZhNjgxOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTA0NDNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zY2MzZmRkNjdmMDQ5NWU3YjEyYTc2NGJlOGM0OTZjYmMwNjY4N2E5MjQ3YmYzMDIxZjEyMGFhZjFhZTMyYjM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.eRyEXQoqJNQ84Pnt05KsN81G1ESfHtDRHcRLUj1sbrk" alt="Image description" width="700" height="300">
+<img src="https://private-user-images.githubusercontent.com/180800281/371739832-3d470852-3381-452b-9b2a-72e0a0fa6818.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjgxODMsIm5iZiI6MTcyOTIyNzg4MywicGF0aCI6Ii8xODA4MDAyODEvMzcxNzM5ODMyLTNkNDcwODUyLTMzODEtNDUyYi05YjJhLTcyZTBhMGZhNjgxOC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTA0NDNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zY2MzZmRkNjdmMDQ5NWU3YjEyYTc2NGJlOGM0OTZjYmMwNjY4N2E5MjQ3YmYzMDIxZjEyMGFhZjFhZTMyYjM1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.eRyEXQoqJNQ84Pnt05KsN81G1ESfHtDRHcRLUj1sbrk" alt="Image description" width="700" height="250">
 
-<img src="https://private-user-images.githubusercontent.com/180800281/371740216-c8c80152-a812-45ea-8e9a-6201f1ab8ca5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjgxODMsIm5iZiI6MTcyOTIyNzg4MywicGF0aCI6Ii8xODA4MDAyODEvMzcxNzQwMjE2LWM4YzgwMTUyLWE4MTItNDVlYS04ZTlhLTYyMDFmMWFiOGNhNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTA0NDNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zYzlhNmIzNzVlOWM5MmVmYzYzZGNkNTAyYmU1MTgyYmY0OGU0OGQwNjM3ZWExN2VmYWUxOGRkZjk1ZjVmNzM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.jU7NxGELaEB1jM4VCb09CxU750en0pJkswXJY_HkWvE" alt="Image description" width="700" height="300">
-
-
-According to the user feedback of V1 prototype, we iterated the design and made the following improvements (V2 prototype):
-
-      ① Create account -> personality test
-
-      ② Change games tab to events tab
-
-      ③ Homepage to filter by friends like instagram or by community like reddit
-
-      ④ Discover to be centered around finding friends or friend groups
-
-      ⑤ Community to find communities to join or find friends in communities
-
-      ⑥ Chat to talk to friends, friend group chats, teamwork, or course help
-
-      ⑦ Events tab to see time based events or available 
+<img src="https://private-user-images.githubusercontent.com/180800281/371740216-c8c80152-a812-45ea-8e9a-6201f1ab8ca5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjgxODMsIm5iZiI6MTcyOTIyNzg4MywicGF0aCI6Ii8xODA4MDAyODEvMzcxNzQwMjE2LWM4YzgwMTUyLWE4MTItNDVlYS04ZTlhLTYyMDFmMWFiOGNhNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTA0NDNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zYzlhNmIzNzVlOWM5MmVmYzYzZGNkNTAyYmU1MTgyYmY0OGU0OGQwNjM3ZWExN2VmYWUxOGRkZjk1ZjVmNzM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.jU7NxGELaEB1jM4VCb09CxU750en0pJkswXJY_HkWvE" alt="Image description" width="700" height="250">
 
 
-<img src="https://private-user-images.githubusercontent.com/180800281/377727240-1a5ae2c2-dfa6-40f5-a80e-33192964fbcf.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjc3NTMsIm5iZiI6MTcyOTIyNzQ1MywicGF0aCI6Ii8xODA4MDAyODEvMzc3NzI3MjQwLTFhNWFlMmMyLWRmYTYtNDBmNS1hODBlLTMzMTkyOTY0ZmJjZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDU3MzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hMDk3MzM4NDIxYTA3Y2VkODMzMGQ0OGM3NjZkYzAwNTc3MzNmNWM2NzVjNDRjOTMxNzk4MDE3Yzk4NjkyYjkyJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.atw2UmLIxp7hiLdsuaX0kII33tInUWEiLi10CQIP54I" alt="Image description" width="700" height="500">
+According to the user feedback of the V1 prototype, we iterated the design and made the following improvements (V2 prototype):
 
+① Create account -> personality test
+
+② Change games tab to events tab
+
+③ Homepage to filter by friends like instagram or by community like reddit
+
+④ Discover to be centered around finding friends or friend groups
+
+⑤ Community to find communities to join or find friends in communities
+
+⑥ Chat to talk to friends, friend group chats, teamwork, or course help
+
+⑦ Events tab to see time based events or available 
+
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371757531-d503a5cf-af5b-43a3-8b67-a5451442b0c9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjg5NDEsIm5iZiI6MTcyOTIyODY0MSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU3NTMxLWQ1MDNhNWNmLWFmNWItNDNhMy04YjY3LWE1NDUxNDQyYjBjOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTE3MjFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00YmY3YTdhODBhMDBhNzQzYmQyMjBlMmM2ZTE0ZmI5MDEzYjg4ZTBjNzEzNjczNTcwNDc5N2JiMzI4OWVlY2Y2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.qInAVo4KVC5Eexme8OQv8KCvRPzpMR1R11ZWp5uMqkg" alt="Image description" width="700" height="300">
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371757534-095d570d-1019-4217-ab5e-b42989d36012.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjg5NDEsIm5iZiI6MTcyOTIyODY0MSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU3NTM0LTA5NWQ1NzBkLTEwMTktNDIxNy1hYjVlLWI0Mjk4OWQzNjAxMi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTE3MjFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1hYzg3ODkzYzg4ZDZiZGFmZDUxYmYzMTAxYWE3ODFlZDBlNjJlNGQ2ZWMxYzUxNDQ2NzA0MzZmZTkxZjE5YzE3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.VYBIdlOPl28ZU1WsACIXjv4XrZAezaFDKV-Gc-fDl3I" alt="Image description" width="700" height="300">
+
+<img src="https://private-user-images.githubusercontent.com/180800281/377732434-4e75a8ed-ee57-4a86-82a4-ea25b5e032ec.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjkyOTAsIm5iZiI6MTcyOTIyODk5MCwicGF0aCI6Ii8xODA4MDAyODEvMzc3NzMyNDM0LTRlNzVhOGVkLWVlNTctNGE4Ni04MmE0LWVhMjViNWUwMzJlYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTIzMTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00YmM5ZjQ5YzdiMzhjYzEzZTc4N2VhYTY0YTk4N2E3MWU3NTkzYzE3MzBjYjcyNjdkZDFiODA3ZTc4NTJiMWZlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.u8bO1M99NaLnwlWXAV8KLXuDxD72bMto9gZB1WMqdj0" alt="Image description" width="700" height="300">
+
+
+**4. Design Iterative (V3)**
+
+We found 13 users to test the v2 prototype and give some feedback. Based on the feedback of users, we iterated the function again (v3 prototype).
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371758734-4d8866e3-2d70-4896-a872-cf5fe85ea6b9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzAyMjksIm5iZiI6MTcyOTIyOTkyOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU4NzM0LTRkODg2NmUzLTJkNzAtNDg5Ni1hODcyLWNmNWZlODVlYTZiOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTM4NDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04NjM2Y2ViNTYyZDRiMzJhNjkwZGNjMTkzOTMyOGUyNTZmNzY4YjZkMjhhZDQzZTU5ZDVjYTg2OGNiODcxYTk1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.eFGtUev_0xVmGHz9mXJWueOtZK0LSTFk7Au3qaC61Zc" alt="Image description" width="700" height="400">
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371758737-a7c51006-c3e1-4b9e-b16a-66586856ff7e.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzAyMjksIm5iZiI6MTcyOTIyOTkyOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU4NzM3LWE3YzUxMDA2LWMzZTEtNGI5ZS1iMTZhLTY2NTg2ODU2ZmY3ZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTM4NDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jOTdlNTdmMjIyZTJmZGY1ZjZjMzc0MjM0YTM1MmMxNWEzYTc5ZDdlYTBmODM0NjQwNzRiZDBjNGQwZjlkMjQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.PwhAPtYTNznTgjfqHmgVQNyYim-pgb6D7XicJYanXsU" alt="Image description" width="700" height="400">
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371758739-7588ee24-56d2-4b12-88d0-83fc3ba6d52c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzAyMjksIm5iZiI6MTcyOTIyOTkyOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU4NzM5LTc1ODhlZTI0LTU2ZDItNGIxMi04OGQwLTgzZmMzYmE2ZDUyYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTM4NDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zN2QyMTE1MDMzODgyMmFiMjgyMWUzM2YzN2EwZjhmYjYyOTZkYTc0MGFhZTE4M2NhMDU0YjRhYzFhYWNmMWViJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9._O6qi41WiVm8lMhv5oVFh85sWXKYYK9Bk1lKVcqN-MQ" alt="Image description" width="700" height="250">
+
+**(1) User testing:** Based on the feedback of 13 users, we have put together the content that needs to be improved and improved as follows:
+<img src="https://private-user-images.githubusercontent.com/180800281/377740570-fed9a531-778a-49e9-bfed-65c0c01a0920.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzEzNzUsIm5iZiI6MTcyOTIzMTA3NSwicGF0aCI6Ii8xODA4MDAyODEvMzc3NzQwNTcwLWZlZDlhNTMxLTc3OGEtNDllOS1iZmVkLTY1YzBjMDFhMDkyMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTU3NTVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04MTA0YThlZWQwYzFjMDI0YzNkY2FiNDFkMDQwYTM3NTI5NDBhZjA1Mjk1ZDQwYzRkMmNlYWU0MTMyZDNlOTZjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.fRdVioCEXjvulZLW6tb83blqdFRwSoSaKnEqoJXL5m4" alt="Image description" width="700" height="250">
+
+
+**(2) Prototype 3 is modified as follows：**
+
+① Personal homepage add view, post and interests
+
+② Recommendation page add filter function，post details (user with major, follow button, post topic/tags, time, like, comment, share, options), post page, show comments
+
+③ Course page add faculties page, clubs & societies page, topics/interests page, page feed, most compatible friends, filter by interests
+
+④ Find friends page add other peoples profiles, group profile
+
+⑤ Message page add set status (busy, study or free) and streak function
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371759321-a5d237ad-07ec-4bed-927a-3990eaa8ecc4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzIwMzksIm5iZiI6MTcyOTIzMTczOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU5MzIxLWE1ZDIzN2FkLTA3ZWMtNGJlZC05MjdhLTM5OTBlYWE4ZWNjNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNjA4NTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03Y2M0NWQzM2EyYTc3ODdhMzdlYTZmYmNmZTdlYjQ1Zjg0YjI0OTkxYjViMzk4Y2VhOTIwZjEzMTcwNzU3NTU3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.vxXsbhXmYuyBRgtb_CXAMRBT7YiBp46bMQOomvpl0y8" alt="Image description" width="700" height="200">
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371759323-4d5d08a6-2477-4b7b-8bba-3584d8e56adc.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzIwMzksIm5iZiI6MTcyOTIzMTczOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU5MzIzLTRkNWQwOGE2LTI0NzctNGI3Yi04YmJhLTM1ODRkOGU1NmFkYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNjA4NTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1lZjk5MzdlNjEwYWJhMzg3N2RiMTU1Y2RjZTYwNTlkMTVlNjdhYTAyYTY2ZmZkZGY2Y2U0YmUzOTcyNzhjZGVkJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.2TYKJwktTii42Wh_ttgi63Bp0qyMS5RHBHFVjOtXtpg" alt="Image description" width="700" height="250">
+
+<img src="https://private-user-images.githubusercontent.com/180800281/371759325-11040fff-6ded-476a-94eb-a07e4919fa8e.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzIwMzksIm5iZiI6MTcyOTIzMTczOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU5MzI1LTExMDQwZmZmLTZkZWQtNDc2YS05NGViLWEwN2U0OTE5ZmE4ZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNjA4NTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zYTk0ZWVkOTAyOGYzZjAyMTY5OWE4NGEwMmE2ZmNmNTlhYzIxOTMyNTFmOTFkMzFkOGQ2YWE5NjlhZjAyNTkwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.nlTRbkuta24zxJsZG9yvdnKcmUNUnZ10QTtrUy4wE_A" alt="Image description" width="700" height="200">
+
+
+**5. Design Iterative (V4)**
+
+
+
+
+
+
+**6. Limitations and improvements**
+
+While the app design successfully addresses the issue of social distancing, there are some limitations:
+
+**(1) Privacy concerns:** Some users are wary of sharing emotional data in real time. Future updates will need to further optimize how emotional data is shared anonymously or privately.
+
+**(2) Technical challenges: **Achieving real-time geolocation and sentiment mapping requires significant server resources and optimization to avoid delays and ensure accurate data updates.
+
+We refer to self-determination theory (SDT) to understand how autonomy, competence, and relatedness drive users' social motivation. These insights help us ensure that features such as interest-based connectivity and emotional sharing meet users' needs for connection and belonging.
 
 
 
@@ -157,6 +211,12 @@ According to the user feedback of V1 prototype, we iterated the design and made 
 
 
 # Reference
+[1] Norman, D. A. (2013). The design of everyday things (Revised and expanded ed.). Basic Books.
+[2] Nielsen, J. (1994). Usability engineering. Academic Press.
+[3] Bishop, J. (2013). The psychology of social networking: Why people use social media. International Journal of Web Based Communities, 9(1), 18-34. https://doi.org/10.1504/IJWBC.2013.051296
+[4] Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68-78. https://doi.org/10.1037/0003-066X.55.1.68
+[5] Venkatesh, V., Thong, J. Y., & Xu, X. (2012). Consumer acceptance and use of information technology: Extending the unified theory of acceptance and use of technology. MIS Quarterly, 36(1), 157-178. https://doi.org/10.2307/41410412
+[6] Sharp, H., Rogers, Y., & Preece, J. (2019). Interaction design: Beyond human-computer interaction (5th ed.). Wiley.
 
 
 
