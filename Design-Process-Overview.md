@@ -30,26 +30,26 @@
 
 On the UQ campus, many students feel isolated and lack opportunities to make meaningful social connections with others, leading to a decline in mental health, academic performance, and the overall campus experience. Especially in a diverse and large campus environment, students often find it difficult to find peers who match their interests, moods, or preferences. The problem space is as follows:
 
-**Increased isolation:** Although students are in a crowded campus environment, they still lack opportunities to build deep relationships with others and have difficulty finding friends or partners who share common interests. This sense of isolation is especially pronounced for freshmen or out-of-town students.
+**1. Increased isolation:** Although students are in a crowded campus environment, they still lack opportunities to build deep relationships with others and have difficulty finding friends or partners who share common interests. This sense of isolation is especially pronounced for freshmen or out-of-town students.
 
-**Social networking fragmentation:** Even when students use existing social media platforms, social needs on campus are still not well met. Existing social networks or platforms lack campus-specific social features to provide suggestions based on location, activity, or mood in real-time.
+**2. Social networking fragmentation:** Even when students use existing social media platforms, social needs on campus are still not well met. Existing social networks or platforms lack campus-specific social features to provide suggestions based on location, activity, or mood in real-time.
 
-**Mood swings affect interactions:** Students experience mood swings on campus and may be affected by academic pressure, social difficulties, or mental health issues. However, students do not have an easy and intuitive way to express their emotional state, nor do they have a pathway to find peers who are emotionally similar to them, leading to further reduced communication and interaction.
+**3. Mood swings affect interactions:** Students experience mood swings on campus and may be affected by academic pressure, social difficulties, or mental health issues. However, students do not have an easy and intuitive way to express their emotional state, nor do they have a pathway to find peers who are emotionally similar to them, leading to further reduced communication and interaction.
 
-**Lack of personalized social advice:** Students have difficulty getting personalized activity and social recommendations. While there are some interest-based activity recommendation platforms, these often fail to provide customized recommendations for specific contexts or based on real-time emotional states, or to align users' social needs with campus geography.
+**4. Lack of personalized social advice:** Students have difficulty getting personalized activity and social recommendations. While there are some interest-based activity recommendation platforms, these often fail to provide customized recommendations for specific contexts or based on real-time emotional states, or to align users' social needs with campus geography.
 
 Mental health issues: Isolation and social deprivation can affect students' mental health, especially in a highly stressful academic environment where a lack of social support can exacerbate issues such as anxiety and depression.
 
 ## 2. how did you address it?
 The UQ Plaza app helps students have more meaningful social connections and improve their campus experience. Here are the key solutions and features of the app: 
 
-Interest-based connectivity:
+**1.Interest-based connectivity:**
 Students can choose topics or hobbies that interest them, and the app recommends personalized friends and school activities, which means it can ensure that the connections are meaningful and relevant.
 
-Real-time mood map:
+**2. Real-time mood map:**
 Through geolocation (2D and 3D), mood maps show the emotional state of students in various areas of campus. Users can tag their current emotions and see the distribution of similar emotions in others. This feature helps students interact in real-time with people with similar emotions or find peers with those with positive emotions.
 
-Location-based social features:
+**3. Location-based social features:**
 The app uses geolocation to recommend nearby friends, activities, and popular events based on the user's current location and interests. This helps students keep abreast of what's going on around campus and easily connect with those nearby.
 
 Through these features, the UQ Plaza app helps students create more personalized, real-time connections based on their emotional and social needs, facilitating interactions and enhancing social awareness on campus.
@@ -67,7 +67,7 @@ Through these features, the UQ Plaza app helps students create more personalized
 4. Multi-user prototype for demo: Malik & Leah
 5. Tradeshow Talking and presentation: Malik & Leah
 ### Artifacts and process
-1. 1000 word design process overview (wiki page): NA DAI & Liwen Ai
+1. 1000 word design process overview (wiki page): NA DAI & Leah & Malik
 2. Academic paper and several research, sources, insights: all team member
 
    (1) interviews: all team member
