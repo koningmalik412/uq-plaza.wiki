@@ -58,7 +58,7 @@ Through these features, the UQ Plaza app helps students create more personalized
 
 # Process
 
-**1. Problem definition and preliminary research**
+## 1. Problem definition and preliminary research
 
 We first identified the core issue: students feel socially isolated on campus. Our goal is to create an app that enhances social connectivity by leveraging shared interests, emotional states, and real-time campus dynamics. To verify this problem, we have carried out the following work:
 
@@ -73,7 +73,7 @@ We first identified the core issue: students feel socially isolated on campus. O
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371754865-bd6f2b95-414a-40a1-b750-17b380ae3bca.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjU1NTksIm5iZiI6MTcyOTIyNTI1OSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODY1LWJkNmYyYjk1LTQxNGEtNDBhMS1iNzUwLTE3YjM4MGFlM2JjYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDIwNTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mNjZhYTgwNzU1MTA2N2ZkOTJlMWJjMDlmODJiYjY0ZDMwNDVmOTI2ZWQ2Zjk2Y2IxZjEzNGUzNDFjNTBkMWQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.W3st8XQZoJk4LcYUSefvcHFZ3ks9iWXOVXnrREMAt_8" alt="Image description" width="700" height="300">
 
-**2. Creative conception and concept development**
+## 2. Creative conception and concept development
 
 Based on the results of research, interview and observation, our team brainstormed and proposed some solutions that could solve these challenges, such as personalized recommendation, school activity recommendation, platform for searching courses and communicating with teammates, etc., and designed the first prototype (V1), as shown in the figure:
 
@@ -81,7 +81,7 @@ Based on the results of research, interview and observation, our team brainstorm
 
 We apply social presence theory to ensure that design enhances a sense of presence and connection between users, encouraging more authentic and engaging social interactions.
 
-**3. Design evolution (V2)**
+## 3. Design evolution (V2)
 
 In order to further modify and iterate our app functions, we conducted the second round of research and probe:
 
@@ -133,7 +133,7 @@ According to the user feedback of the V1 prototype, we iterated the design and m
 <img src="https://private-user-images.githubusercontent.com/180800281/377732434-4e75a8ed-ee57-4a86-82a4-ea25b5e032ec.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjkyOTAsIm5iZiI6MTcyOTIyODk5MCwicGF0aCI6Ii8xODA4MDAyODEvMzc3NzMyNDM0LTRlNzVhOGVkLWVlNTctNGE4Ni04MmE0LWVhMjViNWUwMzJlYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTIzMTBaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00YmM5ZjQ5YzdiMzhjYzEzZTc4N2VhYTY0YTk4N2E3MWU3NTkzYzE3MzBjYjcyNjdkZDFiODA3ZTc4NTJiMWZlJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.u8bO1M99NaLnwlWXAV8KLXuDxD72bMto9gZB1WMqdj0" alt="Image description" width="700" height="300">
 
 
-**4. Design Iterative (V3)**
+## 4. Design Iterative (V3)
 
 We found 13 users to test the v2 prototype and give some feedback. Based on the feedback of users, we iterated the function again (v3 prototype).
 
@@ -167,14 +167,14 @@ We found 13 users to test the v2 prototype and give some feedback. Based on the 
 <img src="https://private-user-images.githubusercontent.com/180800281/371759325-11040fff-6ded-476a-94eb-a07e4919fa8e.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzIwMzksIm5iZiI6MTcyOTIzMTczOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU5MzI1LTExMDQwZmZmLTZkZWQtNDc2YS05NGViLWEwN2U0OTE5ZmE4ZS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNjA4NTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zYTk0ZWVkOTAyOGYzZjAyMTY5OWE4NGEwMmE2ZmNmNTlhYzIxOTMyNTFmOTFkMzFkOGQ2YWE5NjlhZjAyNTkwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.nlTRbkuta24zxJsZG9yvdnKcmUNUnZ10QTtrUy4wE_A" alt="Image description" width="700" height="200">
 
 
-**5. Design Iterative (V4)**
+## 5. Design Iterative (V4)
 
 
 
 
 
 
-**6. Limitations and improvements**
+## 6. Limitations and improvements
 
 While the app design successfully addresses the issue of social distancing, there are some limitations:
 
