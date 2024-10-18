@@ -57,6 +57,14 @@ Through these features, the UQ Plaza app helps students create more personalized
 
 # Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
 
+**1. Problem definition and preliminary research**
+We first identified the core issue: students feel socially isolated on campus. Our goal is to create an app that enhances social connectivity by leveraging shared interests, emotional states, and real-time campus dynamics. To verify this problem, we have carried out the following work:
+
+**Research:** Find out the reasons and hazards of loneliness among college students, and how to help students solve social problems and alleviate loneliness.
+**User Interviews:** Interview students about their social habits and the challenges of making meaningful connections.
+**Observation:** Study social interactions in major areas of campus to understand when and where social connections are most likely to occur.
+
+
 
 
 # list of who did what in the project
