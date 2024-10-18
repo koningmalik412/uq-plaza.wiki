@@ -28,13 +28,13 @@
 # Summary 
 ## 1. problem/opportunity space
 
-On the UQ campus, many students feel isolated and lack opportunities to make meaningful social connections with others, leading to a decline in mental health, academic performance, and the overall campus experience. Students often find it difficult to find peers who match their interests, moods, or preferences. The problem space is as follows:
+On the UQ campus, many students feel isolated and lack opportunities to make meaningful social connections with others, leading to a decline in mental health. The problem space is as follows:
 
 **1. Increased isolation:** Although students are in a crowded campus environment, they still lack opportunities to build deep relationships with others and have difficulty finding friends or partners who share common interests. This sense of isolation is especially pronounced for freshmen or out-of-town students.
 
 **2. Social networking fragmentation:** Even when students use existing social media platforms, social needs on campus are still not well met. Existing social networks or platforms lack campus-specific social features to provide suggestions based on location, activity, or mood in real-time.
 
-**3. Mood swings affect interactions:** Students experience mood swings on campus and may be affected by academic pressure, social difficulties, or mental health issues. However, students do not have an easy and intuitive way to express their emotional state, nor do they have a pathway to find peers who are emotionally similar to them, leading to further reduced communication and interaction.
+**3. Mood swings affect interactions:** Students experience mood swings on campus and may be affected by academic pressure, social difficulties, or mental health issues. However, students do not have an easy and intuitive way to express their emotional state, leading to further reduced communication and interaction.
 
 
 ## 2. how did you address it?
@@ -103,7 +103,7 @@ According to the user feedback of the V1 prototype, we iterated the design and m
 
 ② Change games tab to events tab
 
-③ Homepage to filter by friends like instagram or by community like reddit
+③ Add filters by friends like instagram or by community like reddit
 
 ④ Discover to be centered around finding friends or friend groups
 
@@ -117,7 +117,7 @@ According to the user feedback of the V1 prototype, we iterated the design and m
 
 ## 4. Design Iterative (V3)
 
-We found 13 users to test the v2 prototype and give some feedback. Based on the feedback of users, we iterated the function again (v3 prototype).
+We found 13 users to test the v2 prototype. Based on these feedback, we iterated the function again (v3 prototype).
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371758734-4d8866e3-2d70-4896-a872-cf5fe85ea6b9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzAyMjksIm5iZiI6MTcyOTIyOTkyOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU4NzM0LTRkODg2NmUzLTJkNzAtNDg5Ni1hODcyLWNmNWZlODVlYTZiOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTM4NDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04NjM2Y2ViNTYyZDRiMzJhNjkwZGNjMTkzOTMyOGUyNTZmNzY4YjZkMjhhZDQzZTU5ZDVjYTg2OGNiODcxYTk1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.eFGtUev_0xVmGHz9mXJWueOtZK0LSTFk7Au3qaC61Zc" alt="Image description" width="700" height="400">
 
@@ -125,7 +125,7 @@ We found 13 users to test the v2 prototype and give some feedback. Based on the 
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371758739-7588ee24-56d2-4b12-88d0-83fc3ba6d52c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzAyMjksIm5iZiI6MTcyOTIyOTkyOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU4NzM5LTc1ODhlZTI0LTU2ZDItNGIxMi04OGQwLTgzZmMzYmE2ZDUyYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTM4NDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zN2QyMTE1MDMzODgyMmFiMjgyMWUzM2YzN2EwZjhmYjYyOTZkYTc0MGFhZTE4M2NhMDU0YjRhYzFhYWNmMWViJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9._O6qi41WiVm8lMhv5oVFh85sWXKYYK9Bk1lKVcqN-MQ" alt="Image description" width="700" height="250">
 
-**(1) User testing:** Based on the feedback of 13 users, we have put together the content that needs to be improved and improved as follows:
+**(1) User testing:** We have put together the feedback (13 users) that needs to be improved as follows:
 
 <img src="https://private-user-images.githubusercontent.com/180800281/377740570-fed9a531-778a-49e9-bfed-65c0c01a0920.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzEzNzUsIm5iZiI6MTcyOTIzMTA3NSwicGF0aCI6Ii8xODA4MDAyODEvMzc3NzQwNTcwLWZlZDlhNTMxLTc3OGEtNDllOS1iZmVkLTY1YzBjMDFhMDkyMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTU3NTVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04MTA0YThlZWQwYzFjMDI0YzNkY2FiNDFkMDQwYTM3NTI5NDBhZjA1Mjk1ZDQwYzRkMmNlYWU0MTMyZDNlOTZjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.fRdVioCEXjvulZLW6tb83blqdFRwSoSaKnEqoJXL5m4" alt="Image description" width="700" height="250">
 
@@ -134,7 +134,7 @@ We found 13 users to test the v2 prototype and give some feedback. Based on the 
 
 ① Personal homepage add view, post and interests
 
-② Recommendation page add filter function，post details (user with major, follow button, post topic, comment, share, options), post page, show comments
+② Recommendation page add filter function，post details (user with major, follow button, post topic, comment, share)
 
 ③ Course page add page feed, most compatible friends, filter by interests
 
@@ -176,8 +176,8 @@ We refer to self-determination theory (SDT) to understand how autonomy, competen
 3. Multi-user prototype for demo: Malik & Leah
 
 ### Artifacts and process
-1. 1000 word design process overview (wiki page): NA DAI & Leah & Malik
-2. Academic paper and several research, sources, insights, and design requirements, Design process method, activities and outcomes: all team member
+1. 1000 word design process overview: NA DAI & Leah & Malik
+2. Research, insights, requirements, process method, activities and outcomes: all team member
 3. Prototyping process: Liwen Ai & Malik
 4. Evaluation: NA DAI & Leah & Jing He
 5. Code part & readme file: Leah & Malik & Jing He
