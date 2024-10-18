@@ -28,15 +28,13 @@
 # Summary 
 ## 1. problem/opportunity space
 
-On the UQ campus, many students feel isolated and lack opportunities to make meaningful social connections with others, leading to a decline in mental health, academic performance, and the overall campus experience. Especially in a diverse and large campus environment, students often find it difficult to find peers who match their interests, moods, or preferences. The problem space is as follows:
+On the UQ campus, many students feel isolated and lack opportunities to make meaningful social connections with others, leading to a decline in mental health, academic performance, and the overall campus experience. Students often find it difficult to find peers who match their interests, moods, or preferences. The problem space is as follows:
 
 **1. Increased isolation:** Although students are in a crowded campus environment, they still lack opportunities to build deep relationships with others and have difficulty finding friends or partners who share common interests. This sense of isolation is especially pronounced for freshmen or out-of-town students.
 
 **2. Social networking fragmentation:** Even when students use existing social media platforms, social needs on campus are still not well met. Existing social networks or platforms lack campus-specific social features to provide suggestions based on location, activity, or mood in real-time.
 
 **3. Mood swings affect interactions:** Students experience mood swings on campus and may be affected by academic pressure, social difficulties, or mental health issues. However, students do not have an easy and intuitive way to express their emotional state, nor do they have a pathway to find peers who are emotionally similar to them, leading to further reduced communication and interaction.
-
-**4. Lack of personalized social advice:** Students have difficulty getting personalized activity and social recommendations. While there are some interest-based activity recommendation platforms, these often fail to provide customized recommendations for specific contexts or based on real-time emotional states, or to align users' social needs with campus geography.
 
 
 ## 2. how did you address it?
@@ -73,7 +71,7 @@ We first identified the core issue: students feel socially isolated on campus. O
 
 ## 2. Creative conception and concept development (v1)
 
-Based on the results of research, interview and observation, our team brainstormed and proposed some solutions that could solve these challenges, such as personalized recommendation, school activity recommendation, platform for searching courses and communicating with teammates, etc., and designed the first prototype (V1), as shown in the figure:
+Based on the results of research, interview and observation, our team brainstormed some solutions, such as personalized recommendation, school activity recommendation, etc., and designed the first prototype (V1), as shown in the figure:
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371757527-38e49639-90cb-402d-9d8d-bdeb7dfde2d7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjY1MDQsIm5iZiI6MTcyOTIyNjIwNCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU3NTI3LTM4ZTQ5NjM5LTkwY2ItNDAyZC05ZDhkLWJkZWI3ZGZkZTJkNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDM2NDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iODAwYzA2YmVhMmM4NThhMTcyOWIyOTgxOGUxMjBhODU3NWMwMzg5NGUxYTU5M2FmODdkNGM3YWViOWJhMjI0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.4umimUxiSnNYEEdIEm1n6-Dq8HarHns8LS3PhGbD29k" alt="Image description" width="700" height="400">
 
@@ -175,20 +173,16 @@ We refer to self-determination theory (SDT) to understand how autonomy, competen
 ### Tradeshow
 1. poster and information sheet design & content & print : NA DAI & Liwen Ai
 2. Three-minute pitch script : NA DAI
-3. Expliolt connection to social and mobile computing concepts: Malik & Leah
-4. Multi-user prototype for demo: Malik & Leah
-5. Tradeshow Talking and presentation: Malik & Leah
+3. Multi-user prototype for demo: Malik & Leah
 
 ### Artifacts and process
 1. 1000 word design process overview (wiki page): NA DAI & Leah & Malik
-2. Academic paper and several research, sources, insights: all team member
-3. Design requirements: all team member
-4. Design process method, activities and outcomes:  all team member
-5. Prototyping process: Liwen Ai & Malik
-6. Evaluation: NA DAI & Leah & Jing He
-7. Code part & readme file: Leah & Malik & Jing He
-8. promotional material: NA DAI & Liwen Ai
-9. Ethical Considerations: Jing He
+2. Academic paper and several research, sources, insights, and design requirements, Design process method, activities and outcomes: all team member
+3. Prototyping process: Liwen Ai & Malik
+4. Evaluation: NA DAI & Leah & Jing He
+5. Code part & readme file: Leah & Malik & Jing He
+6. promotional material: NA DAI & Liwen Ai
+7. Ethical Considerations: Jing He
 
 
 # Reference
