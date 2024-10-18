@@ -38,7 +38,6 @@ On the UQ campus, many students feel isolated and lack opportunities to make mea
 
 **4. Lack of personalized social advice:** Students have difficulty getting personalized activity and social recommendations. While there are some interest-based activity recommendation platforms, these often fail to provide customized recommendations for specific contexts or based on real-time emotional states, or to align users' social needs with campus geography.
 
-Mental health issues: Isolation and social deprivation can affect students' mental health, especially in a highly stressful academic environment where a lack of social support can exacerbate issues such as anxiety and depression.
 
 ## 2. how did you address it?
 
@@ -53,7 +52,6 @@ Through geolocation (2D and 3D), mood maps show the emotional state of students 
 **3. Location-based social features:**
 The app uses geolocation to recommend nearby friends, activities, and popular events based on the user's current location and interests. This helps students keep abreast of what's going on around campus and easily connect with those nearby.
 
-Through these features, the UQ Plaza app helps students create more personalized, real-time connections based on their emotional and social needs, facilitating interactions and enhancing social awareness on campus.
 
 
 # Process
@@ -87,14 +85,6 @@ In order to further modify and iterate our app functions, we conducted the secon
 
 **(1) Research:** We focus on the exploration of app functions and find solutions to the following problems:
 
-① How to keep users engaged with the app long-term?
-
-② Activities or games to build a sense of belonging on campus
-
-③ How to efficiently complete small tasks?
-
-④ How to promote student communication and social interaction?
-
 <img src="https://private-user-images.githubusercontent.com/180800281/377726693-b029e377-8453-4887-862c-1bbed868dab6.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjc3NTMsIm5iZiI6MTcyOTIyNzQ1MywicGF0aCI6Ii8xODA4MDAyODEvMzc3NzI2NjkzLWIwMjllMzc3LTg0NTMtNDg4Ny04NjJjLTFiYmVkODY4ZGFiNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDU3MzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMGYyYjg0NjdiYzdlYWE2NTcxNjA5MGFiNGY4YTlmMjE1OGY2NTFiOWFhNjNmMTgxODk2NGM4NjdkYjU1NzJmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.YGvMxLwWRbMwzftehuRL2olKI0RQcE0Le5Oml48CIu8" alt="Image description" width="700" height="400">
 
 <img src="https://private-user-images.githubusercontent.com/180800281/377726709-b2a2f17b-6f22-48bf-b192-170631fc5f2a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjc3NTMsIm5iZiI6MTcyOTIyNzQ1MywicGF0aCI6Ii8xODA4MDAyODEvMzc3NzI2NzA5LWIyYTJmMTdiLTZmMjItNDhiZi1iMTkyLTE3MDYzMWZjNWYyYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDU3MzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZmU0MGNiNzkzMmY2YTA2ZTkxYjgyMTE5OTA5MzE4NGJlZjQxM2ZlMjYwYzhmZmEyMzU2NDRkMmZjZmIxMzY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.EOdmQjmcfs18xod_53kS6Pfu3vwCxbnj11a_XNKN9Ow" alt="Image description" width="700" height="700">
@@ -118,12 +108,6 @@ According to the user feedback of the V1 prototype, we iterated the design and m
 ③ Homepage to filter by friends like instagram or by community like reddit
 
 ④ Discover to be centered around finding friends or friend groups
-
-⑤ Community to find communities to join or find friends in communities
-
-⑥ Chat to talk to friends, friend group chats, teamwork, or course help
-
-⑦ Events tab to see time based events or available 
 
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371757531-d503a5cf-af5b-43a3-8b67-a5451442b0c9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjg5NDEsIm5iZiI6MTcyOTIyODY0MSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU3NTMxLWQ1MDNhNWNmLWFmNWItNDNhMy04YjY3LWE1NDUxNDQyYjBjOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTE3MjFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00YmY3YTdhODBhMDBhNzQzYmQyMjBlMmM2ZTE0ZmI5MDEzYjg4ZTBjNzEzNjczNTcwNDc5N2JiMzI4OWVlY2Y2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.qInAVo4KVC5Eexme8OQv8KCvRPzpMR1R11ZWp5uMqkg" alt="Image description" width="700" height="300">
@@ -152,13 +136,13 @@ We found 13 users to test the v2 prototype and give some feedback. Based on the 
 
 ① Personal homepage add view, post and interests
 
-② Recommendation page add filter function，post details (user with major, follow button, post topic/tags, time, like, comment, share, options), post page, show comments
+② Recommendation page add filter function，post details (user with major, follow button, post topic, comment, share, options), post page, show comments
 
-③ Course page add faculties page, clubs & societies page, topics/interests page, page feed, most compatible friends, filter by interests
+③ Course page add page feed, most compatible friends, filter by interests
 
 ④ Find friends page add other peoples profiles, group profile
 
-⑤ Message page add set status (busy, study or free) and streak function
+⑤ Message page add set status and streak function
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371759321-a5d237ad-07ec-4bed-927a-3990eaa8ecc4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzIwMzksIm5iZiI6MTcyOTIzMTczOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU5MzIxLWE1ZDIzN2FkLTA3ZWMtNGJlZC05MjdhLTM5OTBlYWE4ZWNjNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNjA4NTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03Y2M0NWQzM2EyYTc3ODdhMzdlYTZmYmNmZTdlYjQ1Zjg0YjI0OTkxYjViMzk4Y2VhOTIwZjEzMTcwNzU3NTU3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.vxXsbhXmYuyBRgtb_CXAMRBT7YiBp46bMQOomvpl0y8" alt="Image description" width="700" height="200">
 
@@ -187,23 +171,19 @@ We refer to self-determination theory (SDT) to understand how autonomy, competen
 
 
 # list of who did what in the project
+
 ### Tradeshow
 1. poster and information sheet design & content & print : NA DAI & Liwen Ai
 2. Three-minute pitch script : NA DAI
 3. Expliolt connection to social and mobile computing concepts: Malik & Leah
 4. Multi-user prototype for demo: Malik & Leah
 5. Tradeshow Talking and presentation: Malik & Leah
+
 ### Artifacts and process
 1. 1000 word design process overview (wiki page): NA DAI & Leah & Malik
 2. Academic paper and several research, sources, insights: all team member
-
-   (1) interviews: all team member
-
-   (2) Observations: NA DAI & Liwen Ai & Malik & Jing He
-
-   (3) prove: Leah
 3. Design requirements: all team member
-4. Design process method, activities and outcomes:  all team member (Ideation & Inspiration/mood boards & UX goals)
+4. Design process method, activities and outcomes:  all team member
 5. Prototyping process: Liwen Ai & Malik
 6. Evaluation: NA DAI & Leah & Jing He
 7. Code part & readme file: Leah & Malik & Jing He
