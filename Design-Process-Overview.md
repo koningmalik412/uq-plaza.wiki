@@ -144,6 +144,7 @@ We found 13 users to test the v2 prototype and give some feedback. Based on the 
 <img src="https://private-user-images.githubusercontent.com/180800281/371758739-7588ee24-56d2-4b12-88d0-83fc3ba6d52c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzAyMjksIm5iZiI6MTcyOTIyOTkyOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU4NzM5LTc1ODhlZTI0LTU2ZDItNGIxMi04OGQwLTgzZmMzYmE2ZDUyYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTM4NDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zN2QyMTE1MDMzODgyMmFiMjgyMWUzM2YzN2EwZjhmYjYyOTZkYTc0MGFhZTE4M2NhMDU0YjRhYzFhYWNmMWViJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9._O6qi41WiVm8lMhv5oVFh85sWXKYYK9Bk1lKVcqN-MQ" alt="Image description" width="700" height="250">
 
 **(1) User testing:** Based on the feedback of 13 users, we have put together the content that needs to be improved and improved as follows:
+
 <img src="https://private-user-images.githubusercontent.com/180800281/377740570-fed9a531-778a-49e9-bfed-65c0c01a0920.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzEzNzUsIm5iZiI6MTcyOTIzMTA3NSwicGF0aCI6Ii8xODA4MDAyODEvMzc3NzQwNTcwLWZlZDlhNTMxLTc3OGEtNDllOS1iZmVkLTY1YzBjMDFhMDkyMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTU3NTVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04MTA0YThlZWQwYzFjMDI0YzNkY2FiNDFkMDQwYTM3NTI5NDBhZjA1Mjk1ZDQwYzRkMmNlYWU0MTMyZDNlOTZjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.fRdVioCEXjvulZLW6tb83blqdFRwSoSaKnEqoJXL5m4" alt="Image description" width="700" height="250">
 
 
@@ -179,7 +180,7 @@ While the app design successfully addresses the issue of social distancing, ther
 
 **(1) Privacy concerns:** Some users are wary of sharing emotional data in real time. Future updates will need to further optimize how emotional data is shared anonymously or privately.
 
-**(2) Technical challenges: **Achieving real-time geolocation and sentiment mapping requires significant server resources and optimization to avoid delays and ensure accurate data updates.
+**(2) Technical challenges:** Achieving real-time geolocation and sentiment mapping requires significant server resources and optimization to avoid delays and ensure accurate data updates.
 
 We refer to self-determination theory (SDT) to understand how autonomy, competence, and relatedness drive users' social motivation. These insights help us ensure that features such as interest-based connectivity and emotional sharing meet users' needs for connection and belonging.
 
@@ -211,11 +212,17 @@ We refer to self-determination theory (SDT) to understand how autonomy, competen
 
 
 # Reference
+
 [1] Norman, D. A. (2013). The design of everyday things (Revised and expanded ed.). Basic Books.
+
 [2] Nielsen, J. (1994). Usability engineering. Academic Press.
+
 [3] Bishop, J. (2013). The psychology of social networking: Why people use social media. International Journal of Web Based Communities, 9(1), 18-34. https://doi.org/10.1504/IJWBC.2013.051296
+
 [4] Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. American Psychologist, 55(1), 68-78. https://doi.org/10.1037/0003-066X.55.1.68
+
 [5] Venkatesh, V., Thong, J. Y., & Xu, X. (2012). Consumer acceptance and use of information technology: Extending the unified theory of acceptance and use of technology. MIS Quarterly, 36(1), 157-178. https://doi.org/10.2307/41410412
+
 [6] Sharp, H., Rogers, Y., & Preece, J. (2019). Interaction design: Beyond human-computer interaction (5th ed.). Wiley.
 
 
