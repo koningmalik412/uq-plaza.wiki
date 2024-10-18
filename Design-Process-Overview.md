@@ -73,7 +73,7 @@ We first identified the core issue: students feel socially isolated on campus. O
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371754865-bd6f2b95-414a-40a1-b750-17b380ae3bca.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjU1NTksIm5iZiI6MTcyOTIyNTI1OSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODY1LWJkNmYyYjk1LTQxNGEtNDBhMS1iNzUwLTE3YjM4MGFlM2JjYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDIwNTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mNjZhYTgwNzU1MTA2N2ZkOTJlMWJjMDlmODJiYjY0ZDMwNDVmOTI2ZWQ2Zjk2Y2IxZjEzNGUzNDFjNTBkMWQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.W3st8XQZoJk4LcYUSefvcHFZ3ks9iWXOVXnrREMAt_8" alt="Image description" width="700" height="300">
 
-## 2. Creative conception and concept development
+## 2. Creative conception and concept development (v1)
 
 Based on the results of research, interview and observation, our team brainstormed and proposed some solutions that could solve these challenges, such as personalized recommendation, school activity recommendation, platform for searching courses and communicating with teammates, etc., and designed the first prototype (V1), as shown in the figure:
 
