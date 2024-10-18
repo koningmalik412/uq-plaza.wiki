@@ -56,7 +56,7 @@ The app uses geolocation to recommend nearby friends, activities, and popular ev
 Through these features, the UQ Plaza app helps students create more personalized, real-time connections based on their emotional and social needs, facilitating interactions and enhancing social awareness on campus.
 
 
-# Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
+# Process
 
 **1. Problem definition and preliminary research**
 
