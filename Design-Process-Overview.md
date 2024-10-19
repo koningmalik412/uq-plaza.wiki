@@ -199,9 +199,3 @@ We refer to self-determination theory (SDT) to understand how autonomy, competen
 
 [6] Sharp, H., Rogers, Y., & Preece, J. (2019). Interaction design: Beyond human-computer interaction (5th ed.). Wiley.
 
-
-
-
-***
-
-***
