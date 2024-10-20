@@ -19,7 +19,7 @@
 <img src="https://private-user-images.githubusercontent.com/180800281/377674407-2f973630-7e2d-47cc-a70c-7f4b5d77ab26.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMTI0MDEsIm5iZiI6MTcyOTIxMjEwMSwicGF0aCI6Ii8xODA4MDAyODEvMzc3Njc0NDA3LTJmOTczNjMwLTdlMmQtNDdjYy1hNzBjLTdmNGI1ZDc3YWIyNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwMDQxNDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jNzNlYjE1OGExYjc4ZWI1YmIwM2Q4MGYwMzNkNzcwZjM2NDcyNDM3ZDAwNmU1MmNlODcxZjY4YmYxZTE1MWI3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.TkMlhyM7VokUMGXOrHLTdf-5QBkoNeH4e9q9ZKTtXOs" alt="Image description" width="600" height="300">
 
 # Prototype
-## 1. Deploying
+## Deploying the Prototype
 
 To deploy the prototype, initialize the repository using ```git clone```.
 
@@ -44,7 +44,7 @@ for public networks
 #### 4. Let the application initialize itself (this might take a while)
 
 
-## 2. Usage 
+## User Guide
 
 Once the application is running, you'll be met with the login page
 
