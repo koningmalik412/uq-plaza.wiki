@@ -133,18 +133,18 @@ For the Figma document used in the design process, see the following link
 [Figma Prototype](https://www.figma.com/design/DX13iD5eZX0sLRg0v771oW/UQ-Socialization-App?node-id=0-1&t=WQEik1chB6WKlcNU-1)
 
 # Summary 
-## 1. problem/opportunity space
+## 1. Problem/opportunity space
 
-On the UQ campus, many students feel isolated and lack opportunities to make meaningful social connections with others, leading to a decline in mental health. The problem space is as follows:
+At UQ, many students feel socially isolated and struggle to form meaningful social connections, impacting their mental health. The problem can be summarized as:
 
-**1. Increased isolation:** Although students are in a crowded campus environment, they still lack opportunities to build deep relationships with others and have difficulty finding friends or partners who share common interests. This sense of isolation is especially pronounced for freshmen or out-of-town students.
+**1. Increased isolation:** Despite a busy campus, students, especially freshmen, and out-of-owners, find it hard to form deep relationships.
 
-**2. Social networking fragmentation:** Even when students use existing social media platforms, social needs on campus are still not well met. Existing social networks or platforms lack campus-specific social features to provide suggestions based on location, activity, or mood in real-time.
+**2. Social networking fragmentation:** Current platforms do not address campus-specific needs, such as real-time suggestions based on location, activity, or mood.
 
-**3. Mood swings affect interactions:** Students experience mood swings on campus and may be affected by academic pressure, social difficulties, or mental health issues. However, students do not have an easy and intuitive way to express their emotional state, leading to further reduced communication and interaction.
+**3. Mood swings affect interactions:** Mood swings, driven by academic or social pleasure, reduce communication as there is not an easy way to express emotions.
 
 
-## 2. how did you address it?
+## 2. How did you address it?
 
 The UQ Plaza app helps students have more meaningful social connections and improve their campus experience. Here are the key solutions and features of the app: 
 
@@ -152,7 +152,7 @@ The UQ Plaza app helps students have more meaningful social connections and impr
 Students can choose topics or hobbies that interest them, and the app recommends personalized friends and school activities, which means it can ensure that the connections are meaningful and relevant.
 
 **2. Real-time mood map:**
-Through geolocation (2D and 3D), mood maps show the emotional state of students in various areas of campus. Users can tag their current emotions and see the distribution of similar emotions in others. This feature helps students interact in real-time with people with similar emotions or find peers with those with positive emotions.
+Through geolocation (2D and 3D), mood maps show the emotional state of students in various areas of campus. Users can tag their current emotions and see the distribution of similar emotions in others. This feature helps students interact in real time with people with similar emotions or find peers with those with positive emotions.
 
 **3. Location-based social features:**
 The app uses geolocation to recommend nearby friends, activities, and popular events based on the user's current location and interests. This helps students keep abreast of what's going on around campus and easily connect with those nearby.
