@@ -96,6 +96,7 @@ The homepage contains two views, a 'Posts' view and an 'Events' view. These view
 
 <img src="https://github.com/user-attachments/assets/83d8d4cd-c16c-4019-ba34-d4856b3b42bf" width="250" height="400">
 <img src="https://github.com/user-attachments/assets/fe28fbdd-f5c7-484a-ad5f-5e3037258bb5" width="250" height="400">
+
 <img src="https://github.com/user-attachments/assets/80036d4c-eb42-4bf5-8089-58ba8400fb38" width="250" height="400">
 <img src="https://github.com/user-attachments/assets/5f0fcbb7-6a93-4a89-b0af-81239d659442" width="250" height="400">
 
@@ -105,6 +106,7 @@ The live map feature shows where your friends are on campus, providing a way to 
 
 <img src="https://github.com/user-attachments/assets/2bdec950-b588-40e6-9c44-258e92a97033" width="250" height="400">
 <img src="https://github.com/user-attachments/assets/22f96ff8-3d98-41ce-9fc3-3237e6403fbb" width="250" height="400">
+
 <img src="https://github.com/user-attachments/assets/d48524e3-ad0c-4be5-ad84-48209a9f9682" width="250" height="400">
 <img src="https://github.com/user-attachments/assets/13e7b72d-1e79-4c04-8f3d-345e92a85a54" width="250" height="400">
 
