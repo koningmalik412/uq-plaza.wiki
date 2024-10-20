@@ -157,6 +157,9 @@ At UQ, many students feel socially isolated and struggle to form meaningful soci
 
 # Process
 
+All processes recorded in Miro: 
+https://miro.com/app/board/uXjVKo-sxk8=/?share_link_id=741334361337
+
 ## 1. Problem definition and preliminary research
 
 We identified the core issue: students feel socially isolated on campus. We aim to create an app that fosters social connections by focusing on shared interests, emotions, and real-time campus dynamics. To validate this, we completed the following:
