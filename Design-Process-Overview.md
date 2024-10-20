@@ -48,7 +48,7 @@ for public networks
 
 Once the application is running, you'll be met with the login page
 
-<img src="https://github.com/user-attachments/assets/f1fbd50f-8a96-4e90-81c2-8f541345e156" width="300" height="450">
+<img src="https://github.com/user-attachments/assets/f1fbd50f-8a96-4e90-81c2-8f541345e156" width="250" height="400">
 
 
 To log in, there will be a user initialized by default for demo purposes
@@ -73,60 +73,60 @@ After logging in for the first time, you will be taken through the introduction 
 
 (with the exception of demo user s4819215, who will be taken through the introduction pages after every log out, with all of her previous information deleted)
 
-<img src="https://github.com/user-attachments/assets/569872b1-0505-42d9-96fa-b291dc74d616" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/58a4aa73-4fa6-451f-ad19-87877c87cbc7" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/8ff9dec7-1fc2-4fd7-9230-2ea8546d1d12" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/4e530ee9-14c6-4635-9dd1-243c57d0765b" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/dc512661-b2e6-4275-99ae-4a8f096ed4d8" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/6f820c50-cb78-4f7b-b132-7a8b646e921b" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/050c3908-7f84-4513-9d11-ca0695e33b99" width="300" height="450">
+<img src="https://github.com/user-attachments/assets/569872b1-0505-42d9-96fa-b291dc74d616" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/58a4aa73-4fa6-451f-ad19-87877c87cbc7" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/8ff9dec7-1fc2-4fd7-9230-2ea8546d1d12" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/4e530ee9-14c6-4635-9dd1-243c57d0765b" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/dc512661-b2e6-4275-99ae-4a8f096ed4d8" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/6f820c50-cb78-4f7b-b132-7a8b646e921b" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/050c3908-7f84-4513-9d11-ca0695e33b99" width="250" height="400">
 
 
 
 after following the prompts, you will be taken to the homepage. Going to the profile page will show the previously submitted data.
 
 
-<img src="https://github.com/user-attachments/assets/83d8d4cd-c16c-4019-ba34-d4856b3b42bf" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/c23b2e20-93cb-4351-8ca6-d74667090c15" width="300" height="450">
+<img src="https://github.com/user-attachments/assets/83d8d4cd-c16c-4019-ba34-d4856b3b42bf" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/c23b2e20-93cb-4351-8ca6-d74667090c15" width="250" height="400">
 
 ### Application Features
 
 #### 1. Homepage
 The homepage contains two views, a 'Posts' view and an 'Events' view. These views provide the user with content their friends in UQ are posting, or the events currently going on in the communities that they joined.
 
-<img src="https://github.com/user-attachments/assets/83d8d4cd-c16c-4019-ba34-d4856b3b42bf" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/fe28fbdd-f5c7-484a-ad5f-5e3037258bb5" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/80036d4c-eb42-4bf5-8089-58ba8400fb38" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/5f0fcbb7-6a93-4a89-b0af-81239d659442" width="300" height="450">
+<img src="https://github.com/user-attachments/assets/83d8d4cd-c16c-4019-ba34-d4856b3b42bf" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/fe28fbdd-f5c7-484a-ad5f-5e3037258bb5" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/80036d4c-eb42-4bf5-8089-58ba8400fb38" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/5f0fcbb7-6a93-4a89-b0af-81239d659442" width="250" height="400">
 
 
 #### 2. Live Map
 The live map feature shows where your friends are on campus, providing a way to see who you can interact with or perform activities together on that day. Users can post their current status of what they are doing at that location. The map can be toggled between a 2D and a 3D view.
 
-<img src="https://github.com/user-attachments/assets/2bdec950-b588-40e6-9c44-258e92a97033" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/22f96ff8-3d98-41ce-9fc3-3237e6403fbb" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/d48524e3-ad0c-4be5-ad84-48209a9f9682" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/13e7b72d-1e79-4c04-8f3d-345e92a85a54" width="300" height="450">
+<img src="https://github.com/user-attachments/assets/2bdec950-b588-40e6-9c44-258e92a97033" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/22f96ff8-3d98-41ce-9fc3-3237e6403fbb" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/d48524e3-ad0c-4be5-ad84-48209a9f9682" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/13e7b72d-1e79-4c04-8f3d-345e92a85a54" width="250" height="400">
 
 
 #### 3. Community Tab
 The community tab provides a way to meet new people and join new communities. The 'People' tab recommends you people on campus with the most similar interests to you, finding you people who you're most compatible with. This adds incentive into making new connections and provides topics of discussion that you can talk to them about.
 
-<img src="https://github.com/user-attachments/assets/e7b16d38-1cb2-4e64-adcd-c8a4f44872ed" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/5d04fb49-891e-4d63-a738-06eba25bbfbb" width="300" height="450">
+<img src="https://github.com/user-attachments/assets/e7b16d38-1cb2-4e64-adcd-c8a4f44872ed" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/5d04fb49-891e-4d63-a738-06eba25bbfbb" width="250" height="400">
 
 The 'Communities' tab shows communities on UQ that you might like. These communities group UQ students together, inviting another sense of belongingness to its members. The communities show the activities that will be held, interests that people in the community have, and the members of to community sorted by similar interests.
 
-<img src="https://github.com/user-attachments/assets/6213092d-fd9c-4836-8d60-e1b97df1aea1" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/91140a9e-32d7-4b27-a784-4e11e41a82a9" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/472784a1-2bbe-472f-9287-ebe8cbdf8952" width="300" height="450">
+<img src="https://github.com/user-attachments/assets/6213092d-fd9c-4836-8d60-e1b97df1aea1" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/91140a9e-32d7-4b27-a784-4e11e41a82a9" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/472784a1-2bbe-472f-9287-ebe8cbdf8952" width="250" height="400">
 
 
 #### 4. Chat
 The chat feature provides a way to communicate with the friends that you've made on campus.
 
-<img src="https://github.com/user-attachments/assets/3af05b28-7b19-432b-b201-038476d931c4" width="300" height="450">
-<img src="https://github.com/user-attachments/assets/cbb282bb-878d-4259-aff7-4fe51f4f970a" width="300" height="450">
+<img src="https://github.com/user-attachments/assets/3af05b28-7b19-432b-b201-038476d931c4" width="250" height="400">
+<img src="https://github.com/user-attachments/assets/cbb282bb-878d-4259-aff7-4fe51f4f970a" width="250" height="400">
 
 
 For the Figma document used in the design process, see the following link
