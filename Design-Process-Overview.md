@@ -160,6 +160,9 @@ At UQ, many students feel socially isolated and struggle to form meaningful soci
 All processes recorded in Miro: 
 https://miro.com/app/board/uXjVKo-sxk8=/?share_link_id=741334361337
 
+All prototype versions made on Figma are as follows:
+https://www.figma.com/design/DX13iD5eZX0sLRg0v771oW/UQ-Socialization-App?node-id=503-310&t=xtrMrGp4jk91Tetv-1
+
 ## 1. Problem definition and preliminary research
 
 We identified the core issue: students feel socially isolated on campus. We aim to create an app that fosters social connections by focusing on shared interests, emotions, and real-time campus dynamics. To validate this, we completed the following:
@@ -262,9 +265,6 @@ After completing V3, we made the following improvements based on the tutor's fee
 - Added a Real-time mood map (2D & 3D) to showcase mobile functionality
 - Separated Friends and Groups (with the option to follow) into two sections in Discover
 
-
-All prototype versions made on Figma are as follows:
-https://www.figma.com/design/DX13iD5eZX0sLRg0v771oW/UQ-Socialization-App?node-id=503-310&t=xtrMrGp4jk91Tetv-1
 
 ## 6. Limitations and improvements
 
