@@ -177,24 +177,27 @@ We identified the core issue: students feel socially isolated on campus. We aim 
 
 ## 2. Creative conception and concept development (v1)
 
-Based on the results of research, interview and observation, our team brainstormed some solutions, such as personalized recommendation, school activity recommendation, etc., and designed the first prototype (V1), as shown in the figure:
+
+Based on the results of our research, interviews, and observations, we designed the first prototype (V1), as shown in the figure:
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371757527-38e49639-90cb-402d-9d8d-bdeb7dfde2d7.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjY1MDQsIm5iZiI6MTcyOTIyNjIwNCwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU3NTI3LTM4ZTQ5NjM5LTkwY2ItNDAyZC05ZDhkLWJkZWI3ZGZkZTJkNy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDM2NDRaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iODAwYzA2YmVhMmM4NThhMTcyOWIyOTgxOGUxMjBhODU3NWMwMzg5NGUxYTU5M2FmODdkNGM3YWViOWJhMjI0JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.4umimUxiSnNYEEdIEm1n6-Dq8HarHns8LS3PhGbD29k" alt="Image description" width="700" height="400">
 
-We apply social presence theory to ensure that design enhances a sense of presence and connection between users, encouraging more authentic and engaging social interactions.
+It features five tabs in the bottom navigation bar: Home, Campus (focused on study-related information), Lifestyle, Friends, and Profile.
 
 ## 3. Design evolution (V2)
 
-In order to further modify and iterate our app functions, we conducted the second round of research and probe:
+To further refine and iterate on our app’s functions, we first conducted research. 
 
-**(1) Research:** We focus on the exploration of app functions and find solutions to the following problems:
+**(1) Research:** 
 
 <img src="https://private-user-images.githubusercontent.com/180800281/377726693-b029e377-8453-4887-862c-1bbed868dab6.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjc3NTMsIm5iZiI6MTcyOTIyNzQ1MywicGF0aCI6Ii8xODA4MDAyODEvMzc3NzI2NjkzLWIwMjllMzc3LTg0NTMtNDg4Ny04NjJjLTFiYmVkODY4ZGFiNi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDU3MzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1iMGYyYjg0NjdiYzdlYWE2NTcxNjA5MGFiNGY4YTlmMjE1OGY2NTFiOWFhNjNmMTgxODk2NGM4NjdkYjU1NzJmJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.YGvMxLwWRbMwzftehuRL2olKI0RQcE0Le5Oml48CIu8" alt="Image description" width="700" height="400">
 
 <img src="https://private-user-images.githubusercontent.com/180800281/377726709-b2a2f17b-6f22-48bf-b192-170631fc5f2a.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjc3NTMsIm5iZiI6MTcyOTIyNzQ1MywicGF0aCI6Ii8xODA4MDAyODEvMzc3NzI2NzA5LWIyYTJmMTdiLTZmMjItNDhiZi1iMTkyLTE3MDYzMWZjNWYyYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDU3MzNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0wZmU0MGNiNzkzMmY2YTA2ZTkxYjgyMTE5OTA5MzE4NGJlZjQxM2ZlMjYwYzhmZmEyMzU2NDRkMmZjZmIxMzY1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.EOdmQjmcfs18xod_53kS6Pfu3vwCxbnj11a_XNKN9Ow" alt="Image description" width="700" height="700">
 
-      
-**(2) Probe:** We designed several questions based on app functions to collect feedback from users after testing.
+
+Then, we designed specific questions based on app features to gather feedback from user testing.
+
+**(2) Probe:**
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371739438-834133eb-f421-4615-b941-ff17588cd0df.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjgxNjIsIm5iZiI6MTcyOTIyNzg2MiwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzM5NDM4LTgzNDEzM2ViLWY0MjEtNDYxNS1iOTQxLWZmMTc1ODhjZDBkZi5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTA0MjJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mZjJiM2I1MTRlNjdiNDI3NDNkMWQ2ZmE5Y2ViZjU2NzYxMGM5N2JhYTRkZGFlYjcxOTIyNGNmMzJiYTExNDkwJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.VhQR0MPaSPr7mNgrVQzwtekFt5WyOKv3k4wRjeOiBSk" alt="Image description" width="700" height="250">
 
@@ -203,16 +206,12 @@ In order to further modify and iterate our app functions, we conducted the secon
 <img src="https://private-user-images.githubusercontent.com/180800281/371740216-c8c80152-a812-45ea-8e9a-6201f1ab8ca5.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjgxODMsIm5iZiI6MTcyOTIyNzg4MywicGF0aCI6Ii8xODA4MDAyODEvMzcxNzQwMjE2LWM4YzgwMTUyLWE4MTItNDVlYS04ZTlhLTYyMDFmMWFiOGNhNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTA0NDNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zYzlhNmIzNzVlOWM5MmVmYzYzZGNkNTAyYmU1MTgyYmY0OGU0OGQwNjM3ZWExN2VmYWUxOGRkZjk1ZjVmNzM4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.jU7NxGELaEB1jM4VCb09CxU750en0pJkswXJY_HkWvE" alt="Image description" width="700" height="250">
 
 
-According to the user feedback of the V1 prototype, we iterated the design and made the following improvements (V2 prototype):
+Based on the feedback, we developed Version 2 with the following changes:
 
-① Create account -> personality test
-
-② Change games tab to events tab
-
-③ Add filters by friends like instagram or by community like reddit
-
-④ Discover to be centered around finding friends or friend groups
-
+- Updated the layout of the Home page
+- Changed "Lifestyle" to "Event"
+- Renamed "Friends" to "Discover," which now recommends friends with shared interests
+- Added a Message page
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371757531-d503a5cf-af5b-43a3-8b67-a5451442b0c9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjg5NDEsIm5iZiI6MTcyOTIyODY0MSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU3NTMxLWQ1MDNhNWNmLWFmNWItNDNhMy04YjY3LWE1NDUxNDQyYjBjOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTE3MjFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00YmY3YTdhODBhMDBhNzQzYmQyMjBlMmM2ZTE0ZmI5MDEzYjg4ZTBjNzEzNjczNTcwNDc5N2JiMzI4OWVlY2Y2JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.qInAVo4KVC5Eexme8OQv8KCvRPzpMR1R11ZWp5uMqkg" alt="Image description" width="700" height="300">
 
@@ -223,7 +222,7 @@ According to the user feedback of the V1 prototype, we iterated the design and m
 
 ## 4. Design Iterative (V3)
 
-We found 13 users to test the v2 prototype. Based on these feedback, we iterated the function again (v3 prototype).
+**(1) User Test: **
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371758734-4d8866e3-2d70-4896-a872-cf5fe85ea6b9.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzAyMjksIm5iZiI6MTcyOTIyOTkyOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU4NzM0LTRkODg2NmUzLTJkNzAtNDg5Ni1hODcyLWNmNWZlODVlYTZiOS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTM4NDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04NjM2Y2ViNTYyZDRiMzJhNjkwZGNjMTkzOTMyOGUyNTZmNzY4YjZkMjhhZDQzZTU5ZDVjYTg2OGNiODcxYTk1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.eFGtUev_0xVmGHz9mXJWueOtZK0LSTFk7Au3qaC61Zc" alt="Image description" width="700" height="400">
 
@@ -231,22 +230,17 @@ We found 13 users to test the v2 prototype. Based on these feedback, we iterated
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371758739-7588ee24-56d2-4b12-88d0-83fc3ba6d52c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzAyMjksIm5iZiI6MTcyOTIyOTkyOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU4NzM5LTc1ODhlZTI0LTU2ZDItNGIxMi04OGQwLTgzZmMzYmE2ZDUyYy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTM4NDlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zN2QyMTE1MDMzODgyMmFiMjgyMWUzM2YzN2EwZjhmYjYyOTZkYTc0MGFhZTE4M2NhMDU0YjRhYzFhYWNmMWViJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9._O6qi41WiVm8lMhv5oVFh85sWXKYYK9Bk1lKVcqN-MQ" alt="Image description" width="700" height="250">
 
-**(1) User testing:** We have put together the feedback (13 users) that needs to be improved as follows:
 
 <img src="https://private-user-images.githubusercontent.com/180800281/377740570-fed9a531-778a-49e9-bfed-65c0c01a0920.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzEzNzUsIm5iZiI6MTcyOTIzMTA3NSwicGF0aCI6Ii8xODA4MDAyODEvMzc3NzQwNTcwLWZlZDlhNTMxLTc3OGEtNDllOS1iZmVkLTY1YzBjMDFhMDkyMC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNTU3NTVaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT04MTA0YThlZWQwYzFjMDI0YzNkY2FiNDFkMDQwYTM3NTI5NDBhZjA1Mjk1ZDQwYzRkMmNlYWU0MTMyZDNlOTZjJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.fRdVioCEXjvulZLW6tb83blqdFRwSoSaKnEqoJXL5m4" alt="Image description" width="700" height="250">
 
 
-**(2) Prototype 3 is modified as follows：**
+**(2)Version 3 has been developed, with the following changes: **
 
-① Personal homepage add view, post and interests
-
-② Recommendation page add filter function，post details (user with major, follow button, post topic, comment, share)
-
-③ Course page add page feed, most compatible friends, filter by interests
-
-④ Find friends page add other peoples profiles, group profile
-
-⑤ Message page add set status and streak function
+- Added a Start process to gather user information at the beginning
+- Included an emotional status feature on the Profile page
+- Enabled like, comment, and share functions for posts on the Home page
+- Added the option to add friends in the Discover section
+- Introduced a status and streak feature in the Message section
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371759321-a5d237ad-07ec-4bed-927a-3990eaa8ecc4.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMzIwMzksIm5iZiI6MTcyOTIzMTczOSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU5MzIxLWE1ZDIzN2FkLTA3ZWMtNGJlZC05MjdhLTM5OTBlYWE4ZWNjNC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNjA4NTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03Y2M0NWQzM2EyYTc3ODdhMzdlYTZmYmNmZTdlYjQ1Zjg0YjI0OTkxYjViMzk4Y2VhOTIwZjEzMTcwNzU3NTU3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.vxXsbhXmYuyBRgtb_CXAMRBT7YiBp46bMQOomvpl0y8" alt="Image description" width="700" height="200">
 
@@ -257,10 +251,16 @@ We found 13 users to test the v2 prototype. Based on these feedback, we iterated
 
 ## 5. Design Iterative (V4)
 
+After completing V3, we made the following improvements based on the tutor's feedback:
+
+- Reduced the number of pages in the Start process
+- Moved the Event feature to the Home section
+- Added a Real-time mood map (2D & 3D) to showcase mobile functionality
+- Separated Friends and Groups (with the option to follow) into two sections in Discover
 
 
-
-
+All prototype versions made on Figma are as follows:
+https://www.figma.com/design/DX13iD5eZX0sLRg0v771oW/UQ-Socialization-App?node-id=503-310&t=xtrMrGp4jk91Tetv-1
 
 ## 6. Limitations and improvements
 
