@@ -159,16 +159,16 @@ The UQ Plaza app helps students build meaningful social connections and enhance 
 
 ## 1. Problem definition and preliminary research
 
-We first identified the core issue: students feel socially isolated on campus. Our goal is to create an app that enhances social connectivity by leveraging shared interests, emotional states, and real-time campus dynamics. To verify this problem, we have carried out the following work:
+We identified the core issue: students feel socially isolated on campus. We aim to create an app that fosters social connections by focusing on shared interests, emotions, and real-time campus dynamics. To validate this, we completed the following:
 
-**(1) Research:** Find out the reasons and hazards of loneliness among college students, and how to help students solve social problems and alleviate loneliness.
+(1) Research: Investigated causes and effects of loneliness among college students and solutions to improve social connections.
 
-**(2) User Interviews:** Interview students about their social habits and the challenges of making meaningful connections.
+(2) User Interviews: Talked to students about their social habits and challenges in forming meaningful relationships.
 
 <img src="https://private-user-images.githubusercontent.com/180800281/377717719-17d5a100-b56d-4e2d-8e3f-ac8cd7c72391.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjUxNjgsIm5iZiI6MTcyOTIyNDg2OCwicGF0aCI6Ii8xODA4MDAyODEvMzc3NzE3NzE5LTE3ZDVhMTAwLWI1NmQtNGUyZC04ZTNmLWFjOGNkN2M3MjM5MS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDE0MjhaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xZGJhYzNmYTE3ZjkzYzMwNzI0NTRkMDY2YjkzOGNlYTBhYWIzYTYwMmUwZDUxODllOTUzZWMwMWUwMTNhMmY4JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.3r46S_HoDPQDn0hMluvDbjWOZjmTpru7Tv2worGMOEM" alt="Image description" width="600" height="250">
 
 
-**(3) Observation:** Study social interactions in major areas of campus to understand when and where social connections are most likely to occur.
+(3) Observation: Analyzed social interactions in key campus areas to understand when and where connections happen.
 
 <img src="https://private-user-images.githubusercontent.com/180800281/371754865-bd6f2b95-414a-40a1-b750-17b380ae3bca.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MjkyMjU1NTksIm5iZiI6MTcyOTIyNTI1OSwicGF0aCI6Ii8xODA4MDAyODEvMzcxNzU0ODY1LWJkNmYyYjk1LTQxNGEtNDBhMS1iNzUwLTE3YjM4MGFlM2JjYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQxMDE4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MTAxOFQwNDIwNTlaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1mNjZhYTgwNzU1MTA2N2ZkOTJlMWJjMDlmODJiYjY0ZDMwNDVmOTI2ZWQ2Zjk2Y2IxZjEzNGUzNDFjNTBkMWQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.W3st8XQZoJk4LcYUSefvcHFZ3ks9iWXOVXnrREMAt_8" alt="Image description" width="700" height="300">
 
