@@ -146,17 +146,13 @@ At UQ, many students feel socially isolated and struggle to form meaningful soci
 
 ## 2. How did you address it?
 
-The UQ Plaza app helps students have more meaningful social connections and improve their campus experience. Here are the key solutions and features of the app: 
+The UQ Plaza app helps students build meaningful social connections and enhance their campus experience. Key features include:
 
-**1.Interest-based connectivity:**
-Students can choose topics or hobbies that interest them, and the app recommends personalized friends and school activities, which means it can ensure that the connections are meaningful and relevant.
+1. **Interest-based connections**: Students select topics or hobbies, and the app suggests friends and activities that match, ensuring relevant connections.
 
-**2. Real-time mood map:**
-Through geolocation (2D and 3D), mood maps show the emotional state of students in various areas of campus. Users can tag their current emotions and see the distribution of similar emotions in others. This feature helps students interact in real time with people with similar emotions or find peers with those with positive emotions.
+2. **Real-time mood map**: Mood maps show students' emotional states around campus. Users can tag their emotions and find others with similar or positive moods, encouraging real-time interactions.
 
-**3. Location-based social features:**
-The app uses geolocation to recommend nearby friends, activities, and popular events based on the user's current location and interests. This helps students keep abreast of what's going on around campus and easily connect with those nearby.
-
+3. **Location-based social features**: Using geolocation, the app recommends nearby friends, activities, and events based on location and interests, keeping students connected to campus happenings.
 
 
 # Process
